@@ -161,7 +161,7 @@
 - [TITOLO VIII · SANZIONI Capo I SANZIONI PENALI Sezione I Abusivismo bancario e finanziario](altro/chp_XXIX.md)
 - [Art. 130. · Abusiva attivita' di raccolta del risparmio](art-130.md)
 - [Art. 131. · Abusiva attivita' bancaria](art-131.md)
-- [Art. 132. · Abusiva attivita' finanziaria](art-132.md)
+- [Art. 132. · (Abusiva attivita' finanziaria)](art-132.md)
 - [Art. 133. · Abuso di denominazione bancaria](art-133.md)
 - [Sezione II · Attivita' di vigilanza](altro/chp_XXX.md)
 - [Art. 134. · Tutela dell'attivita' di vigilanza bancaria e finanziaria](art-134.md)
