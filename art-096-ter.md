@@ -1,14 +1,12 @@
 ## Art. 96-ter.
 
-Art. 9-ter
-
 (Poteri della Banca d'Italia).
 
 1. La Banca d'Italia, avendo riguardo alla tutela dei risparmiatori e alla stabilita' del sistema bancario:
 
 a) riconosce i sistemi di garanzia, approvandone gli statuti, a condizione che i sistemi stessi non presentino caratteristiche tali da comportare una ripartizione squilibrata dei rischi di insolvenza sul sistema bancario;
 
-b) coordina l'attivita' dei sistemi di garanzia con la disciplina >delle crisi bancarie e con l'attivita' di vigilanza;
+b) coordina l'attivita' dei sistemi di garanzia con la disciplina delle crisi bancarie e con l'attivita' di vigilanza;
 
 c) disciplina le modalita' di rimborso, anche con riferimento ai casi di cointestazione;
 
