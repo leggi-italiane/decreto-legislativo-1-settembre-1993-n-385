@@ -1,1 +1,1 @@
-## Sezione V · Liquidazione volontaria
+## Sezione IV · Sistemi di garanzia dei depositanti
