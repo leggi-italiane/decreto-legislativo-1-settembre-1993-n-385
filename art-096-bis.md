@@ -1,8 +1,8 @@
-## Art. 96-bis.
+## Art. 96-bis. · Interventi
 
-(Interventi).
+1. I sistemi di garanzia effettuano i rimborsi nei casi di
 
-1. I sistemi di garanzia effettuano i rimborsi nei casi di liquidazione coatta amministrativa delle banche autorizzate in Italia. Per le succursali di banche comunitarie operanti in Italia, che abbiano aderito in via integrativa a un sistema di garanzia italiano, i rimborsi hanno luogo nei casi in cui sia intervenuto il sistema di garanzia dello Stato di appartenenza. I sistemi di garanzia possono prevedere ulteriori casi e forme di intervento.
+liquidazione coatta amministrativa delle banche autorizzate in Italia. Per le succursali di banche comunitarie operanti in Italia, che abbiano aderito in via integrativa a un sistema di garanzia italiano, i rimborsi hanno luogo nei casi in cui sia intervenuto il sistema di garanzia dello Stato di appartenenza. I sistemi di garanzia possono prevedere ulteriori casi e forme di intervento.
 
 2. I sistemi di garanzia tutelano i depositanti delle succursali comunitarie delle banche italiane; essi possono altresi' prevedere la tutela dei depositanti delle succursali extracomunitarie delle banche italiane.
 
@@ -20,11 +20,9 @@ d) i depositi derivanti da transazioni in relazione alle quali sia intervenuta u
 
 e) i depositi delle amministrazioni dello Stato, degli enti regionali, provinciali, comunali e degli altri enti pubblici territoriali;
 
-f) i depositi effettuati da banche in nome e per conto proprio,
+f) i depositi effettuati da banche in nome e per conto proprio, nonche' i crediti delle stesse;
 
-nonche' i crediti delle stesse;
-
-g) i depositi delle societa' finanziarie indicate nell'articolo 59, comma 1, lettera b), delle compagnie di assicurazione; degli organismi di investimento collettivo del risparmio; di altre societa' dello stesso gruppo bancario;
+g) i depositi delle societa' finanziarie indicate nell'articolo 59, comma 1, lettera b), delle compagnie di assicurazione; degli organismi di investimento collettivo del risparmio; di altre societa' dello stesso gruppo bancario; degli istituti di moneta elettronica;
 
 h) i depositi, anche effettuati per interposta persona, dei componenti gli organi sociali e dell'alta direzione della banca o della capogruppo del gruppo bancario;
 
