@@ -1,1 +1,1 @@
-## Capo II · GRUPPO BANCARIO Sezione I Capogruppo
+## Sezione IV · Sistemi di garanzia dei depositanti
