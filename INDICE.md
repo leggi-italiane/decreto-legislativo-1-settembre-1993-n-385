@@ -187,7 +187,6 @@
 - [TITOLO IX · DISPOSIZIONI TRANSITORIE E FINALI](altro/chp_XXXVII.md)
 - [Art. 146. · Vigilanza sui sistemi di pagamento](art-146.md)
 - [Art. 147. · Altri poteri delle autorita' creditizie](art-147.md)
-- [Art. 148. · Obbligazioni stanziabili](art-148.md)
 - [Art. 149. · Banche popolari](art-149.md)
 - [Art. 150. · Banche di credito cooperativo](art-150.md)
 - [Art. 151. · Banche pubbliche residue](art-151.md)
