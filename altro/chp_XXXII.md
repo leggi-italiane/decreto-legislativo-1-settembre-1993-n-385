@@ -1,1 +1,1 @@
-## Sezione IV · Partecipazione al capitale
+## Capo IV · PARTECIPAZIONE AL CAPITALE

@@ -1,1 +1,1 @@
-## Sezione V · Altre sanzioni penali
+## Capo V · ALTRE SANZIONI
