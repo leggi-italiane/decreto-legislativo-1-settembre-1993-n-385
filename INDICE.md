@@ -55,7 +55,7 @@
 - [Art. 42. · Nozione di credito alle opere pubbliche](art-042.md)
 - [Sezione II · Credito agrario e peschereccio](altro/chp_XI.md)
 - [Art. 43. · Nozione](art-043.md)
-- [Art. 44. · Garanzie](art-044.md)
+- [Art. 44.](art-044.md)
 - [Art. 45. · Fondo interbancario di garanzia](art-045.md)
 - [Sezione III · Altre operazioni](altro/chp_XII.md)
 - [Art. 46. · Finanziamenti alle imprese: costituzione di privilegi](art-046.md)
