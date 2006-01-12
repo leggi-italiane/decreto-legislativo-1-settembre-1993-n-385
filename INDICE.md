@@ -176,6 +176,7 @@
 - [Capo III · REGOLE GENERALI E CONTROLLI](altro/chp_XXXII.md)
 - [Art. 127. · Regole generali](art-127.md)
 - [Art. 128. · Controlli](art-128.md)
+- [Art. 128-bis.](art-128-bis.md)
 - [TITOLO VII · ALTRI CONTROLLI](altro/chp_XXXIII.md)
 - [Art. 129. · Emissione di valori mobiliari](art-129.md)
 - [TITOLO VIII · SANZIONI Capo I ABUSIVISMO BANCARIO E FINANZIARIO](altro/chp_XXXIV.md)
