@@ -163,7 +163,7 @@
 - [Art. 115. · Ambito di applicazione](art-115.md)
 - [Art. 116. · Pubblicita'](art-116.md)
 - [Art. 117. · Contratti](art-117.md)
-- [Art. 118. · Modifica unilaterale delle condizioni contrattuali](art-118.md)
+- [Art. 118.](art-118.md)
 - [Art. 119. · Comunicazioni periodiche alla clientela](art-119.md)
 - [Art. 120. · Decorrenza delle valute e modalita' di calcolo degli interessi](art-120.md)
 - [Capo II · CREDITO AL CONSUMO](altro/chp_XXXI.md)
