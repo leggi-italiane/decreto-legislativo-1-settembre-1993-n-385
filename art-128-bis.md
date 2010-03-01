@@ -5,3 +5,5 @@
 2. Con deliberazione del CICR, su proposta della Banca d'Italia, sono determinati i criteri di svolgimento delle procedure di risoluzione delle controversie e di composizione dell'organo decidente, in modo che risulti assicurata l'imparzialita' dello stesso e la rappresentativita' dei soggetti interessati. Le procedure devono in ogni caso assicurare la rapidita', l'economicita' della soluzione delle controversie e l'effettivita' della tutela.
 
 3. Le disposizioni di cui ai commi 1 e 2 non pregiudicano per il cliente il ricorso, in qualunque momento, a ogni altro mezzo di tutela previsto dall'ordinamento.
+
+3-bis. La Banca d'Italia, quando riceve un reclamo da parte della clientela dei soggetti di cui al comma 1, indica al reclamante la possibilita' di adire i sistemi previsti ai sensi del presente articolo.
