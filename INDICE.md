@@ -65,7 +65,7 @@
 - [Art. 50. · Decreto ingiuntivo](art-050.md)
 - [TITOLO III · VIGILANZA Capo I VIGILANZA SULLE BANCHE](altro/chp_XIV.md)
 - [Art. 51. · Vigilanza informativa](art-051.md)
-- [Art. 52. · Comunicazioni del collegio sindacale e dei soggetti incaricati del controllo legale dei conti](art-052.md)
+- [Art. 52. · Comunicazioni del collegio sindacale e dei soggetti incaricati della revisione legale dei conti](art-052.md)
 - [Art. 53. · Vigilanza regolamentare](art-053.md)
 - [Art. 54. · Vigilanza ispettiva](art-054.md)
 - [Art. 55. · Controlli sulle succursali in Italia di banche comunitarie](art-055.md)
