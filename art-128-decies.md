@@ -1,0 +1,5 @@
+## Art. 128-decies. · Disposizioni di trasparenza e poteri della Banca d'Italia
+
+1. Agli agenti in attivita' finanziaria e ai mediatori creditizi si applicano, in quanto compatibili, le norme del titolo VI. La Banca d'Italia puo' stabilire ulteriori regole per garantire la trasparenza e la correttezza nei rapporti con la clientela.
+
+2. La Banca d'Italia esercita il controllo sui soggetti iscritti negli elenchi per verificare l'osservanza delle disposizioni di cui al comma 1 e della relativa disciplina di attuazione. A questo fine la Banca d'Italia puo' chiedere agli agenti in attivita' finanziaria e ai mediatori creditizi la comunicazione di dati e di notizie e la trasmissione di atti e di documenti, fissando i relativi termini, nonche' effettuare ispezioni anche con la collaborazione della Guardia di finanza, che agisce con i poteri ad essa attribuiti per l'accertamento dell'imposta sul valore aggiunto e delle imposte sui redditi, utilizzando strutture e personale esistenti in modo da non determinare oneri aggiuntivi.

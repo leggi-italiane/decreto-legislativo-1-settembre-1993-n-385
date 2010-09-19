@@ -4,4 +4,4 @@
 
 2. Gli istituti di pagamento indicano negli atti e nella corrispondenza l'iscrizione nell'albo.
 
-3. Per la prestazione dei servizi di pagamento in Italia gli istituti di pagamento possono avvalersi soltanto degli agenti in attivita' finanziaria, di cui al decreto legislativo 25 settembre 1999, n. 374, nonche' degli altri soggetti autorizzati alla prestazione di servizi di pagamento di cui all'articolo 114-sexies.
+3. COMMA ABROGATO DAL D.LGS. 13 AGOSTO 2010, N. 141.
