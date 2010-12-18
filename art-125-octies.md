@@ -12,7 +12,7 @@ c) il tasso debitore;
 
 d) le penali, le spese o gli interessi di mora eventualmente applicabili.
 
-3. La Banca d'Italia, in conformita' alle deliberazioni del CICR, detta disposizioni di attuazione del presente comma, con riferimento:
+3. La Banca d'Italia, in conformita' alle deliberazioni del CICR, detta disposizioni di attuazione del comma 2, con riferimento:
 
 a) al termine di invio della comunicazione;
 

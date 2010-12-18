@@ -4,8 +4,8 @@
 
 Nello stesso termine gli interessati possono altresi' chiedere di essere sentiti personalmente.
 
-2. Avverso i provvedimenti di cui primo comma, e' ammesso ricorso dell'interessato alla giurisdizione esclusiva del Tribunale amministrativo regionale nella cui circoscrizione ha sede l'Organismo. Il ricorso e' notificato all'Organismo entro sessanta giorni dalla sua comunicazione e depositato presso la cancelleria della Corte d'appello entro trenta giorni dalla notificazione predetta.
+2. Avverso i provvedimenti di cui primo comma, e' ammesso ricorso dell'interessato alla giurisdizione esclusiva del Tribunale amministrativo regionale nella cui circoscrizione ha sede l'Organismo. Il ricorso e' notificato all'Organismo entro sessanta giorni dalla sua comunicazione e depositato presso il Tribunale amministrativo regionale competente entro trenta giorni dalla notificazione predetta.
 
-3. Si applicano le norme procedurali del processo amministrativo, in quanto compatibili, compresa la sospensione della dell'esecutivita' del provvedimento impugnato per gravi motivi.
+3. Si applicano le norme procedurali del processo amministrativo, in quanto compatibili, compresa la sospensione . . . dell'esecutivita' del provvedimento impugnato per gravi motivi.
 
 4. La decisione del TAR e' impugnabile dinanzi il Consiglio di Stato e copia della stessa e' trasmessa all'Organismo ai fini della pubblicazione, per estratto.

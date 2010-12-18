@@ -2,7 +2,7 @@
 
 1. L'iscrizione all'elenco di cui all'articolo 128-quater, comma 2, e' subordinata al ricorrere dei seguenti requisiti:
 
-a) per le persone fisiche: cittadinanza italiana o di uno Stato dell'Unione europea ovvero di Stato diverso secondo le disposizioni dell'articolo 2 del testo unico delle disposizioni concernenti la disciplina del testo unico delle disposizioni concernenti la disciplina dell'immigrazione e norme sulla condizione dello straniero, di cui al decreto legislativo 25 luglio 1998, n. 286, e domicilio nel territorio della Repubblica;
+a) per le persone fisiche: cittadinanza italiana o di uno Stato dell'Unione europea ovvero di Stato diverso secondo le disposizioni dell'articolo 2 del testo unico delle disposizioni concernenti la disciplina . . . dell'immigrazione e norme sulla condizione dello straniero, di cui al decreto legislativo 25 luglio 1998, n. 286, e domicilio nel territorio della Repubblica;
 
 b) per i soggetti diversi dalle persone fisiche: sede legale e amministrativa o, per i soggetti comunitari, stabile organizzazione nel territorio della Repubblica;
 

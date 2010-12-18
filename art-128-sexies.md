@@ -6,4 +6,4 @@
 
 3. Il mediatore creditizio puo' svolgere esclusivamente l'attivita' indicata al comma 1 nonche' attivita' connesse o strumentali.
 
-4. Il mediatore creditizio svolge la propria attivita' senza essere legato ad alcune delle parti da rapporti che ne possano compromettere l'indipendenza.
+4. Il mediatore creditizio svolge la propria attivita' senza essere legato ad alcuna delle parti da rapporti che ne possano compromettere l'indipendenza.
