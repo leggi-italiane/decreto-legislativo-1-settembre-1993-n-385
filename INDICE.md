@@ -86,7 +86,7 @@
 - [Art. 66. · Vigilanza informativa](art-066.md)
 - [Art. 67. · Vigilanza regolamentare](art-067.md)
 - [Art. 68. · Vigilanza ispettiva](art-068.md)
-- [Art. 69. · Collaborazione tra autorita' e obblighi informativi](art-069.md)
+- [Art. 69.](art-069.md)
 - [TITOLO IV · DISCIPLINA DELLE CRISI Capo I BANCHE Sezione I Amministrazione straordinaria](altro/chp_XVIII.md)
 - [Art. 70. · Provvedimento](art-070.md)
 - [Art. 71. · Organi della procedura](art-071.md)
