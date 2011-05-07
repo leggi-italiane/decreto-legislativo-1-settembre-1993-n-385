@@ -30,10 +30,10 @@ i) i depositi, anche effettuati per interposta persona, dei titolari delle parte
 
 l) i depositi per i quali il depositante ha ottenuto dalla banca, a titolo individuale, tassi e condizioni che hanno concorso a deteriorare la situazione finanziaria della banca, in base a quanto accertato dai commissari liquidatori.
 
-5. Il limite massimo di rimborso per ciascun depositante non puo' essere inferiore a lire duecento milioni.
+5. Il limite di rimborso per ciascun depositante e' pari a 100.000 euro. La Banca d'Italia aggiorna tale limite per adeguarlo alle eventuali variazioni apportate dalla Commissione europea in funzione del tasso di inflazione.
 
 6. Sono ammessi al rimborso i crediti, non esclusi ai sensi del comma 4, che possono essere fatti valere nei confronti della banca in liquidazione coatta amministrativa, secondo quanto previsto dalla sezione III del presente titolo.
 
-7. Il rimborso e' effettuato, sino all'ammontare del controvalore di 20.000 ECU, entro tre mesi dalla data del provvedimento di liquidazione coatta amministrativa. Il termine puo' essere prorogato dalla Banca d'Italia, in circostanze eccezionali o in casi speciali, per un periodo complessivo non superiore a nove mesi. La Banca d'Italia stabilisce modalita' e termini per il rimborso dell'ammontare residuo dovuto ed aggiorna il limite di 20.000 ECU per adeguarlo alle eventuali modifiche della normativa comunitaria.
+7. Il rimborso e' effettuato entro venti giorni lavorativi dalla data in cui si producono gli effetti del provvedimento di liquidazione coatta ai sensi dell'articolo 83, comma 1. Il termine puo' essere prorogato dalla Banca d'Italia, in circostanze del tutto eccezionali per un periodo complessivo non superiore a 10 giorni lavorativi.
 
 8. I sistemi di garanzia subentrano nei diritti dei depositanti nei confronti della banca in liquidazione coatta amministrativa nei limiti dei rimborsi effettuati e, entro tali limiti, percepiscono i riparti erogati dalla liquidazione in via prioritaria rispetto ai depositanti destinatari dei rimborsi medesimi.
