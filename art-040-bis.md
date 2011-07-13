@@ -10,4 +10,4 @@
 
 5. Per gli atti previsti dal presente articolo non e' necessaria l'autentica notarile.
 
-6. Le disposizioni di cui al presente articolo si applicano, nei casi e alle condizioni ivi previsti, anche ai finanziamenti concessi da enti di previdenza obbligatoria ai loro iscritti.
+6. Le disposizioni di cui al presente articolo si applicano ai mutui e ai finanziamenti, anche non fondiari, concessi da banche ed intermediari finanziari, ovvero concessi da enti di previdenza obbligatoria ai propri dipendenti o iscritti.

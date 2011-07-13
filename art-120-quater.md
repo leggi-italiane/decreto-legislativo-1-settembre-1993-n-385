@@ -4,7 +4,7 @@
 
 2. Per effetto della surrogazione di cui al comma 1, il mutuante surrogato subentra nelle garanzie, personali e reali, accessorie al credito cui la surrogazione si riferisce.
 
-3. La surrogazione di cui al comma 1 comporta il trasferimento del contratto, alle condizioni stipulate tra il cliente e l'intermediario subentrante, con esclusione di penali o altri oneri di qualsiasi natura. L'annotamento di surrogazione puo' essere richiesto al conservatore senza formalita', allegando copia autentica dell'atto di surrogazione stipulato per atto pubblico o scrittura privata.
+3. La surrogazione di cui al comma 1 comporta il trasferimento del contratto, alle condizioni stipulate tra il cliente e l'intermediario subentrante, con esclusione di penali o altri oneri di qualsiasi natura. L'annotamento di surrogazione puo' essere richiesto al conservatore senza formalita', allegando copia autentica dell'atto di surrogazione stipulato per atto pubblico o scrittura privata. Con provvedimento del direttore dell'Agenzia del territorio di concerto con il Ministero della giustizia, sono stabilite specifiche modalita' di presentazione, per via telematica, dell'atto di surrogazione.
 
 4. Non possono essere imposte al cliente spese o commissioni per la concessione del nuovo finanziamento, per l'istruttoria e per gli accertamenti catastali, che si svolgono secondo procedure di collaborazione tra intermediari improntate a criteri di massima riduzione dei tempi, degli adempimenti e dei costi connessi. In ogni caso, gli intermediari non applicano alla clientela costi di alcun genere, neanche in forma indiretta, per l'esecuzione delle formalita' connesse alle operazioni di surrogazione.
 
@@ -12,7 +12,7 @@
 
 6. E' nullo ogni patto, anche posteriore alla stipulazione del contratto, con il quale si impedisca o si renda oneroso per il debitore l'esercizio della facolta' di surrogazione di cui al comma 1. La nullita' del patto non comporta la nullita' del contratto.
 
-7. Nel caso in cui la surrogazione di cui al comma 1 non si perfezioni entro il termine di trenta giorni dalla data della richiesta di avvio delle procedure di collaborazione da parte del mutuante surrogato al finanziatore originario, quest'ultimo e' comunque tenuto a risarcire il cliente in misura pari all'1 per cento del valore del finanziamento per ciascun mese o frazione di mese di ritardo. Resta ferma la possibilita' per il finanziatore originario di rivalersi sul mutuante surrogato, nel caso in cui il ritardo sia dovuto a cause allo stesso imputabili.
+7. Nel caso in cui la surrogazione di cui al comma 1 non si perfezioni entro il termine di trenta giorni lavorativi dalla data della richiesta al finanziatore originario di avvio delle procedure di collaborazione da parte del mutuante surrogato, il finanziatore originario e' tenuto a risarcire il cliente in misura pari all'uno per cento del debito residuo del finanziamento per ciascun mese o frazione di mese di ritardo. Resta ferma la possibilita' per il finanziatore originario di rivalersi sul mutuante surrogato, nel caso in cui il ritardo sia dovuto a cause allo stesso imputabili.
 
 8. La surrogazione per volonta' del debitore e la rinegoziazione di cui al presente articolo non comportano il venir meno dei benefici fiscali.
 
