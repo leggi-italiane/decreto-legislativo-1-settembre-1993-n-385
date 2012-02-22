@@ -6,10 +6,12 @@
 
 3. In caso di incapienza del patrimonio destinato l'istituto di pagamento risponde anche con il proprio patrimonio delle obbligazioni nei confronti degli utenti dei servizi di pagamento e di quanti vantino diritti derivanti dall'esercizio delle attivita' accessorie e strumentali.
 
-4. Con riferimento al patrimonio destinato l'istituto di pagamento tiene separatamente i libri e le scritture contabili prescritti dagli articoli 2214, e seguenti, del codice civile, nel rispetto dei principi contabili internazionali.
+4. Con riferimento al patrimonio destinato l'istituto di pagamento tiene separatamente i libri e le scritture contabili prescritti dagli articoli 2214, e seguenti, del codice civile, nel rispetto dei principi contabili internazionali. Gli amministratori redigono un separato rendiconto per il patrimonio destinato, da allegare al bilancio d'esercizio dell'istituto di pagamento.
 
 5. In caso di sottoposizione a procedura concorsuale del soggetto autorizzato alla prestazione di servizi di pagamento ai sensi dell'articolo 114 - novies, comma 4, l'amministrazione del patrimonio destinato e' attribuita agli organi della procedura, che provvedono con gestione separata alla liquidazione dello stesso secondo le regole ordinarie. Gli ordini di pagamento e le attivita' accessorie e strumentali a valere sul patrimonio destinato che siano state avviate prima dell'avvio della procedura continuano ad avere esecuzione e ad esso continuano ad applicarsi le previsioni contenute nel presente articolo. A decorrere dalla data di apertura della procedura non possono essere accettati nuovi ordini di pagamento ne' stipulati nuovi contratti. Gli organi della procedura possono trasferire o affidare in gestione a banche o altri intermediari autorizzati alla prestazione di servizi di pagamento, i beni e i rapporti giuridici ricompresi nel patrimonio destinato e le relative passivita'. Ai fini della liquidazione del patrimonio destinato si applica l'articolo 91, commi 2 e 3, intendendosi equiparati gli utenti dei servizi di pagamento ai clienti aventi diritto alla restituzione di strumenti finanziari.
 
 6. La Banca d'Italia puo' nominare un liquidatore per gli adempimenti di cui al comma 5, in luogo degli organi della procedura, ove cio' sia necessario per l'ordinata liquidazione del patrimonio destinato.
 
 7. Il tribunale competente per l'avvio della procedura concorsuale del soggetto autorizzato alla prestazione di servizi di pagamento informa la Banca d'Italia della pendenza del procedimento.
+
+7-bis. Ai patrimoni destinati costituiti ai sensi del presente articolo si applicano esclusivamente le disposizioni del codice civile espressamente richiamate.

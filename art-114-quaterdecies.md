@@ -12,7 +12,7 @@ b) ordinare la convocazione degli organi collegiali degli istituti di pagamento,
 
 c) procedere direttamente alla convocazione degli organi collegiali degli istituti di pagamento quando gli organi competenti non abbiano ottemperato a quanto previsto dalla lettera b);
 
-d) adottare per le materie indicate nel comma 2, ove la situazione lo richieda, provvedimenti specifici nei confronti di singoli istituti di pagamento, riguardanti anche la restrizione delle attivita' o della struttura territoriale, nonche' il divieto di effettuare determinate operazioni e di distribuire utili o altri elementi del patrimonio.
+d) adottare per le materie indicate nel comma 2, ove la situazione lo richieda, provvedimenti specifici nei confronti di singoli istituti di pagamento, riguardanti anche la restrizione delle attivita' o della struttura territoriale, nonche' il divieto di effettuare determinate operazioni e di distribuire utili o altri elementi del patrimonio nonche', con riferimento a strumenti finanziari computabili nel patrimonio a fini di vigilanza, il divieto di pagare interessi.
 
 4. La Banca d'Italia puo' effettuare ispezioni presso gli istituti di pagamento, i loro agenti o i soggetti a cui sono esternalizzate attivita' e richiedere a essi l'esibizione di documenti e gli atti che ritenga necessari. La Banca d'Italia notifica all'autorita' competente dello Stato comunitario ospitante l'intenzione di effettuare ispezioni sul territorio di quest'ultimo nei confronti di istituti di pagamento, dei loro agenti o dei soggetti a cui sono esternalizzate attivita' ovvero richiede alle autorita' competenti del medesimo Stato comunitario di effettuare tali accertamenti.
 
