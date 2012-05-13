@@ -1,7 +1,11 @@
-## Art. 114-quater. · Vigilanza
+## Art. 114-quater. · Istituti di moneta elettronica
 
-1. Agli istituti di moneta elettronica si applicano, in quanto compatibili, le disposizioni contenute nel Titolo II, Capi III. . . e IV; nel Titolo III, fatta eccezione per l'articolo 56; nel Titolo IV, Capo I, fatta eccezione per la Sezione IV; nel Titolo VI, Capi I e III; nel Titolo VIII, articoli 134, 139 e 140.
+1. La Banca d'Italia iscrive in un apposito albo gli istituti di moneta elettronica autorizzati in Italia e le relative succursali nonche' le succursali in Italia degli istituti di moneta elettronica con sede legale in uno Stato comunitario o extracomunitario.
 
-2. Ai fini dell'applicazione del Titolo III, Capo II, gli istituti di moneta elettronica sono assimilati alle societa' finanziarie previste dall'articolo 59, comma 1, lettera b). La Banca d'Italia puo' emanare disposizioni per sottoporre a vigilanza su base consolidata gli istituti e i soggetti che svolgono attivita' connesse o strumentali o altre attivita' finanziarie, non sottoposti a vigilanza su base consolidata ai sensi del Titolo III, Capo II, Sezione II.
+2. Gli istituti di moneta elettronica trasformano immediatamente in moneta elettronica i fondi ricevuti dal richiedente; per la distribuzione e il rimborso della moneta elettronica possono avvalersi di persone fisiche o giuridiche che agiscano in loro nome.
 
-3. La Banca d'ltalia puo' stabilire, a fini prudenziali, un limite massimo al valore nominale della moneta elettronica. PERIODO SOPPRESSO DAL D.LGS. 27 GENNAIO 2010, N.11.
+3. Gli istituti di moneta elettronica possono:
+
+a) prestare servizi di pagamento e le relative attivita' accessorie ai sensi dell'articolo 114-octies senza necessita' di apposita autorizzazione ai sensi dell'articolo 114-novies;
+
+b) prestare servizi operativi e accessori strettamente connessi all'emissione di moneta elettronica.

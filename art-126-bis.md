@@ -2,7 +2,7 @@
 
 1. Il presente capo si applica ai contratti quadro relativi a servizi di pagamento e alle operazioni di pagamento, anche se queste non rientrano in un contratto quadro, quando i servizi sono offerti sul territorio della Repubblica.
 
-2. Ai fini del presente capo, per servizi di pagamento si intende anche l'emissione di moneta elettronica.
+2. Ai fini del presente capo, per servizi di pagamento si intende anche l'emissione di moneta elettronica. Allo Stato italiano, agli altri Stati comunitari, alle pubbliche amministrazioni statali, regionali e locali, che, agendo in veste di pubblica autorita', emettono moneta elettronica, si applica soltanto l'articolo 126-novies.
 
 3. In deroga all'articolo 127, comma 1, le parti possono accordarsi nel senso che le previsioni del presente capo non si applicano, interamente o parzialmente, se l'utilizzatore di servizi di pagamento non e' un consumatore, ne' una micro-impresa.
 

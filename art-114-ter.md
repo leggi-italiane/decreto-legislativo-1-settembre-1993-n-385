@@ -1,11 +1,15 @@
-## Art. 114-ter. · Autorizzazione all'attivita' e operativita' transfrontaliera
+## Art. 114-ter. · Rimborso della moneta elettronica
 
-1. La Banca d'Italia autorizza gli istituti di moneta elettronica all'esercizio dell'attivita' quando ricorrono le condizioni previste dall'articolo 14, comma 1 . . .. Agli istituti di moneta elettronica si applicano altresi' i commi 2, 2-bis e 3 dell'articolo 14.
+1. L'emittente di moneta elettronica rimborsa, su richiesta del detentore, la moneta elettronica in ogni momento e al valore nominale, secondo le modalita' e le condizioni indicate nel contratto di emissione in conformita' dell'articolo 126-novies. Il diritto al rimborso si estingue per prescrizione nei termini ordinari di cui all'articolo 2946 del codice civile.
 
-2. Gli istituti di moneta elettronica italiani possono operare:
+2. Il detentore puo' chiedere il rimborso:
 
-a) in uno Stato comunitario, anche senza stabilirvi succursali, nel rispetto delle procedure fissate dalla Banca d'Italia;
+a) prima della scadenza del contratto, nella misura richiesta;
 
-b) in uno Stato extracomunitario, anche senza stabilirvi succursali, previa autorizzazione della Banca d'Italia.
+b) alla scadenza del contratto o successivamente:
 
-3. Agli istituti di moneta elettronica con sede legale in un altro Stato comunitario, che intendono operare in Italia, si applicano gli articoli 15, comma 3, e 16, comma 3. Agli istituti di moneta elettronica con sede legale in uno Stato extracomunitario che intendono operare in Italia, si applicano gli articoli 14, comma 4, 15, comma 4, e 16, comma 4.
+1) per il valore monetario totale della moneta elettronica detenuta;
+
+2) nella misura richiesta, se l'emittente e' un istituto di moneta elettronica autorizzato ai sensi dell'articolo 114-quinquies, comma 4, e i fondi di pertinenza del medesimo detentore possono essere impiegati per finalita' diverse dall'utilizzo di moneta elettronica, senza che sia predeterminata la quota utilizzabile come moneta elettronica.
+
+3. I soggetti, diversi da un consumatore, che accettino in pagamento moneta elettronica possono regolare in via contrattuale con l'emittente di moneta elettronica il diritto al rimborso loro spettante nei suoi confronti, anche in deroga al comma 2.

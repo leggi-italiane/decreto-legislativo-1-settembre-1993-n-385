@@ -1,15 +1,41 @@
-## Art. 114-quinquies.
+## Art. 114-quinquies. · Autorizzazione e operativita' transfrontaliera
 
-(Deroghe).
+1. La Banca d'Italia autorizza gli istituti di moneta elettronica quando ricorrono le seguenti condizioni:
 
-1. La Banca d'Italia puo' esentare gli stituti di moneta elettronica dall'applicazione di disposizioni previste dal presente titolo, quando ricorrono una o piu' delle seguenti condizioni:
+a) sia adottata la forma di societa' per azioni, di societa' in accomandita per azioni, di societa' a responsabilita' limitata o di societa' cooperativa;
 
-a) l'importo complessivo della moneta elettronica emessa dall'istituto di moneta elettronica non e' superiore all'ammontare massimo stabilito dalla Banca d'Italia in conformita' alla disciplina comunitaria;
+b) la sede legale e la direzione generale siano situate nel territorio della Repubblica;
 
-b) la moneta elettronica emessa dall'istituto di moneta elettronica e' accettata in pagamento esclusivamente da soggetti controllati dall'istituto, che svolgono funzioni operative o altre funzioni accessorie connesse con la moneta elettronica emessa o distribuita dall'istituto, da soggetti controllanti l'istituto emittente e da altri soggetti controllati dal medesimo controllante;
+c) il capitale versato sia di ammontare non inferiore a quello determinato dalla Banca d'Italia;
 
-c) la moneta elettronica emessa dall'istituto di moneta elettronica e' accettata in pagamento solo da un numero limitato di imprese, individuate in base alla loro ubicazione o al loro stretto rapporto finanziario o commerciale con l'istituto.
+d) venga presentato un programma concernente l'attivita' iniziale e la struttura organizzativa, unitamente all'atto costitutivo e allo statuto;
 
-2. Ai fini dell'esenzione prevista dal comma 1, gli accordi contrattuali devono prevedere un limite massimo al valore nominale della moneta elettronica a disposizione di ciascun cliente non superiore all'importo stabilito dalla Banca d'Italia in conformita' alla disciplina comunitaria.
+e) i titolari di partecipazioni di cui all'articolo 19 e gli esponenti aziendali possiedano, rispettivamente, i requisiti previsti ai sensi degli articoli 25 e 26;
 
-3. Gli istituti di moneta elettronica esentati ai sensi del comma 1 non beneficiano delle disposizioni per il mutuo riconoscimento.
+f) non sussistano, tra gli istituti di moneta elettronica o i soggetti del gruppo di appartenenza e altri soggetti, stretti legami che ostacolino l'effettivo esercizio delle funzioni di vigilanza.
+
+2. La Banca d'Italia nega l'autorizzazione quando dalla verifica delle condizioni indicate nel comma 1 non risulti garantita la sana e prudente gestione ovvero il regolare funzionamento del sistema dei pagamenti.
+
+3. La Banca d'Italia disciplina la procedura di autorizzazione, i casi di revoca e le ipotesi di decadenza quando l'istituto autorizzato non abbia iniziato l'esercizio dell'attivita'.
+
+4. La Banca d'Italia autorizza all'emissione di moneta elettronica soggetti che esercitino anche altre attivita' imprenditoriali quando:
+
+a) ricorrano le condizioni indicate al comma 1, ad eccezione del possesso dei requisiti di professionalita' degli esponenti aziendali;
+
+b) per l'attivita' di emissione di moneta elettronica, la prestazione dei servizi di pagamento e per le relative attivita' accessorie e strumentali sia costituito un unico patrimonio destinato con le modalita' e agli effetti stabiliti dagli articoli 114-quinquies.1, comma 5, e 114-terdecies;
+
+c) siano individuati uno o piu' soggetti responsabili del patrimonio di cui alla lettera b); ad essi si applica l'articolo 26, limitatamente ai requisiti di onorabilita' e professionalita'.
+
+5. Se lo svolgimento delle attivita' imprenditoriali di cui al comma 4 rischia di danneggiare la solidita' finanziaria dell'istituto di moneta elettronica o l'esercizio effettivo della vigilanza, la Banca d'Italia puo' imporre la costituzione di una societa' che svolga esclusivamente l'attivita' di emissione di moneta elettronica.
+
+6. Gli istituti di moneta elettronica italiani possono operare:
+
+a) in uno Stato comunitario, anche senza stabilirvi succursali, nel rispetto delle procedure fissate dalla Banca d'Italia;
+
+b) in uno Stato extracomunitario, anche senza stabilirvi succursali, previa autorizzazione della Banca d'Italia.
+
+7. Gli istituti di moneta elettronica con sede legale in un altro Stato comunitario, che intendono operare in Italia, possono operare nel territorio della Repubblica anche senza stabilirvi succursali dopo che la Banca d'Italia sia stata informata dall'autorita' competente dello Stato di appartenenza.
+
+8. L'emissione di moneta elettronica da parte di un istituto di moneta elettronica con sede legale in uno Stato extracomunitario e' subordinata all'apertura di una succursale in Italia autorizzata dalla Banca d'Italia ai sensi del presente articolo in presenza di condizioni corrispondenti a quelle del comma 1, lettere c), d), e) ed f). L'autorizzazione e' rilasciata, sentito il Ministero degli affari esteri, tenendo anche conto della condizione di reciprocita'.
+
+9. La Banca d'Italia detta disposizioni attuative del presente articolo.
