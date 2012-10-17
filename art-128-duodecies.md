@@ -8,18 +8,22 @@ b) la sospensione dall'esercizio dell'attivita' per un periodo non inferiore a s
 
 c) la cancellazione dagli elenchi previsti dagli articoli 128-quater,comma 2 e 128-sexies, comma 2.
 
-2. Per le violazioni previste dal comma 1, contestati gli addebiti agli interessati e valutate le deduzioni presentate entro trenta giorni, e' applicata una delle misure di cui al comma 1, tenuto conto della rilevanza delle infrazioni accertate. La delibera di applicazione e' pubblicata, per estratto, entro il termine di trenta giorni dalla data di notificazione, a cura e spese del soggetto interessato, su almeno due quotidiani a diffusione nazionale, di cui uno economico.
+1-bis. In caso di inosservanza da parte del punto di contatto centrale, ovvero, nel caso in cui non deve essere istituito, da parte degli agenti previsti dall'articolo 128-quater, comma 7, degli obblighi derivanti dalle disposizioni nazionali ad essi applicabili, l'Organismo ne da' comunicazione all'autorita' del Paese d'origine.
 
-3. E' disposta altresi' la cancellazione dagli elenchi di cui agli articoli 128-quater, comma 2, e 128-sexies, comma 2, nel caso previsto dall'articolo 144 comma 8, e nei seguenti casi:
+Se mancano o risultano inadeguati i provvedimenti di questa autorita'. L'Organismo informa il Ministero dell'economia e delle finanze che, sentito il Ministero degli affari esteri, puo' vietare ai suddetti agenti di intraprendere nuove operazioni nel territorio della Repubblica, dandone comunicazione all'autorita' del Paese d'origine.
+
+2. COMMA ABROGATO DAL D.LGS. 13 AGOSTO 2010, N. 141, COME MODIFICATO DAL D.LGS. 19 SETTEMBRE 2012, N. 169.
+
+3. E' disposta altresi' la cancellazione dagli elenchi di cui agli articoli 128-quater, comma 2, e 128-sexies, comma 2, ... nei seguenti casi:
 
 a) perdita di uno dei requisiti richiesti per l'esercizio dell'attivita';
 
-b) inattivita' protrattasi per oltre un anno;
+b) inattivita' protrattasi per oltre un anno salvo comprovati motivi;
 
 c) cessazione dell'attivita'.
 
 4. L'agente in attivita' finanziaria e il mediatore creditizio cancellati ai sensi del comma 1 possono richiedere una nuova iscrizione purche' siano decorsi cinque anni dalla pubblicazione della cancellazione.
 
-5. Fermo restando l'articolo 144, comma 8, in caso di necessita' e urgenza, puo' essere disposta in via cautelare la sospensione dagli elenchi previsti dagli articoli 128-quater e 128-sexies per un periodo massimo di otto mesi, qualora sussistano precisi elementi che facciano presumere gravi violazioni di norme legislative o amministrative che regolano l'attivita' di agenzia in attivita' finanziaria o di mediazione creditizia.
+5. ..., in caso di necessita' e urgenza, puo' essere disposta in via cautelare la sospensione dagli elenchi previsti dagli articoli 128-quater e 128-sexies per un periodo massimo di otto mesi, qualora sussistano precisi elementi che facciano presumere gravi violazioni di norme legislative o amministrative che regolano l'attivita' di agenzia in attivita' finanziaria o di mediazione creditizia.
 
-6. Nei casi di ostacolo all'esercizio delle funzioni di controllo previste dal presente articolo, l'Organismo applica all'agente in attivita' finanziaria, al legale rappresentante della societa' di agenzia in attivita' finanziaria o al legale rappresentante della societa' di mediazione creditizia, nonche' ai dipendenti, la sanzione amministrativa pecuniaria da euro 2.065 a euro 129.110.
+6. l'Organismo annota negli elenchi i provvedimenti adottati ai sensi del comma 1, lettere b) e c).
