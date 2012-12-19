@@ -4,6 +4,8 @@
 
 2. Alle banche popolari non si applicano gli articoli 2512, 2514 e 2530, primo comma, del codice civile.
 
+2-bis. Gli statuti delle banche popolari determinano il numero massimo di deleghe che possono essere conferite ad un socio, fermo restando il limite di dieci, previsto dall'articolo 2539, primo comma, del codice civile
+
 3. Alle banche di credito cooperativo continuano ad applicarsi le disposizioni degli articoli 7 e 9 della legge 31 gennaio 1992, n. 59, in quanto compatibili.
 
 4. Lo statuto delle banche di credito cooperativo contiene le clausole previste dall'articolo 2514, primo comma, del codice civile.
