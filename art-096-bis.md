@@ -22,7 +22,7 @@ e) i depositi delle amministrazioni dello Stato, degli enti regionali, provincia
 
 f) i depositi effettuati da banche in nome e per conto proprio, nonche' i crediti delle stesse;
 
-g) i depositi delle societa' finanziarie indicate nell'articolo 59, comma 1, lettera b), delle compagnie di assicurazione; degli organismi di investimento collettivo del risparmio; di altre societa' dello stesso gruppo bancario; degli istituti di moneta elettronica;
+g) i depositi delle societa' finanziarie e delle societa' di partecipazione finanziaria mista indicate nell'articolo 59, comma 1, lettere b) e b-bis), b), delle compagnie di assicurazione; degli organismi di investimento collettivo del risparmio; di altre societa' dello stesso gruppo bancario; degli istituti di moneta elettronica;
 
 h) i depositi, anche effettuati per interposta persona, dei componenti gli organi sociali e dell'alta direzione della banca o della capogruppo del gruppo bancario;
 
