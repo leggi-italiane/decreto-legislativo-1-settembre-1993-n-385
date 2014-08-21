@@ -1,0 +1,9 @@
+## Art. 150-ter. · (Disposizioni in tema di partecipazione a banche di credito cooperativo).
+
+1. Alle banche di credito cooperativo che versino in una situazione di inadeguatezza patrimoniale, ovvero siano sottoposte ad amministrazione straordinaria, ai sensi dell'articolo 70, comma 1, lettera b), e' consentita, previa modifica dello statuto sociale ed in deroga alle previsioni di cui all'articolo 150-bis, comma 1, l'emissione di azioni di finanziamento di cui all'articolo 2526 del codice civile.
+
+2. L'emissione delle azioni di cui al comma 1 deve essere autorizzata dalla Banca d'Italia ed esse sono sottoscrivibili solo da parte del Fondo di garanzia dei depositanti del credito cooperativo riconosciuto ai sensi dell'articolo 96, del Fondo di garanzia istituzionale riconosciuto ai sensi dell'articolo 113 del regolamento (UE) n. 575/2013 del Parlamento europeo e del Consiglio, del 26 giugno 2013, e dei fondi mutualistici per la promozione e lo sviluppo della cooperazione, di cui alla legge 31 gennaio 1992, n. 59, in deroga ai limiti di cui all'articolo 34, commi 2 e 4.
+
+3. I diritti patrimoniali e amministrativi, spettanti ai soci finanziatori, anche in deroga ai limiti previsti dall'articolo 2526, secondo comma, terzo periodo, del codice civile, sono stabiliti dallo statuto, ma ad essi spetta comunque il diritto, in deroga alle previsioni dell'articolo 33, comma 3, di designare uno o piu' componenti del consiglio di amministrazione ed il presidente del collegio sindacale.
+
+4. I sottoscrittori delle azioni di finanziamento possono chiedere il rimborso del valore nominale delle azioni. Il consiglio di amministrazione, sentito il collegio sindacale, delibera sulla richiesta di rimborso avendo riguardo alla situazione di liquidita', finanziaria e patrimoniale attuale e prospettica della banca di credito cooperativo. L'efficacia della delibera e' condizionata alla preventiva autorizzazione della Banca d'Italia

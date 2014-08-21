@@ -266,6 +266,7 @@
 - [Art. 149. · Banche popolari](art-149.md)
 - [Art. 150. · Banche di credito cooperativo](art-150.md)
 - [Art. 150-bis. · Disposizioni in tema di banche cooperative.](art-150-bis.md)
+- [Art. 150-ter. · (Disposizioni in tema di partecipazione a banche di credito cooperativo).](art-150-ter.md)
 - [Art. 151. · Banche pubbliche residue](art-151.md)
 - [Art. 152. · Casse comunali di credito agrario e Monti di credito su pegno di seconda categoria](art-152.md)
 - [Art. 153. · Disposizioni relative a particolari operazioni di credito](art-153.md)
