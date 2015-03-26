@@ -39,7 +39,7 @@
 - [Sezione I · Banche popolari](altro/chp_VIII.md)
 - [Art. 29. · Norme generali](art-029.md)
 - [Art. 30. · Soci](art-030.md)
-- [Art. 31. · Trasformazioni e fusioni](art-031.md)
+- [Art. 31. · (Trasformazioni e fusioni).](art-031.md)
 - [Art. 32. · Utili](art-032.md)
 - [Sezione II · Banche di credito cooperativo](altro/chp_IX.md)
 - [Art. 33. · Norme generali](art-033.md)
