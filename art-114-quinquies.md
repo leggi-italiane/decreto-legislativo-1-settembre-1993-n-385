@@ -10,7 +10,9 @@ c) il capitale versato sia di ammontare non inferiore a quello determinato dalla
 
 d) venga presentato un programma concernente l'attivita' iniziale e la struttura organizzativa, unitamente all'atto costitutivo e allo statuto;
 
-e) i titolari di partecipazioni di cui all'articolo 19 e gli esponenti aziendali possiedano, rispettivamente, i requisiti previsti ai sensi degli articoli 25 e 26;
+e) sussistano i presupposti per il rilascio dell'autorizzazione prevista dall'articolo 19 per i titolari delle partecipazioni ivi indicate;
+
+e-bis) i soggetti che svolgono funzioni di amministrazione, direzione e controllo siano idonei, secondo quanto previsto ai sensi dell'articolo 114-quinquies.3;
 
 f) non sussistano, tra gli istituti di moneta elettronica o i soggetti del gruppo di appartenenza e altri soggetti, stretti legami che ostacolino l'effettivo esercizio delle funzioni di vigilanza.
 
@@ -24,7 +26,7 @@ a) ricorrano le condizioni indicate al comma 1, ad eccezione del possesso dei re
 
 b) per l'attivita' di emissione di moneta elettronica, la prestazione dei servizi di pagamento e per le relative attivita' accessorie e strumentali sia costituito un unico patrimonio destinato con le modalita' e agli effetti stabiliti dagli articoli 114-quinquies.1, comma 5, e 114-terdecies;
 
-c) siano individuati uno o piu' soggetti responsabili del patrimonio di cui alla lettera b); ad essi si applica l'articolo 26, limitatamente ai requisiti di onorabilita' e professionalita'.
+c) siano individuati uno o piu' soggetti responsabili del patrimonio di cui alla lettera b); ad essi si applica l'articolo 26, comma 3, lettere a) e b).
 
 5. Se lo svolgimento delle attivita' imprenditoriali di cui al comma 4 rischia di danneggiare la solidita' finanziaria dell'istituto di moneta elettronica o l'esercizio effettivo della vigilanza, la Banca d'Italia puo' imporre la costituzione di una societa' che svolga esclusivamente l'attivita' di emissione di moneta elettronica.
 

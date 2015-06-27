@@ -10,7 +10,9 @@ c) il capitale versato sia di ammontare non inferiore a quello determinato dalla
 
 d) venga presentato un programma concernente l'attivita' iniziale e la struttura organizzativa, unitamente all'atto costitutivo e allo statuto;
 
-e) i titolari di partecipazioni di cui all'articolo 19 e gli esponenti aziendali possiedano, rispettivamente, i requisiti previsti ai sensi degli articoli 25 e 26;
+e) sussistano i presupposti per il rilascio dell'autorizzazione prevista dall'articolo 19 per i titolari delle partecipazioni ivi indicate;
+
+e-bis) i soggetti che svolgono funzioni di amministrazione, direzione e controllo siano idonei, secondo quanto previsto ai sensi dell'articolo 114-undecies;
 
 f) non sussistano, tra gli istituti di pagamento o i soggetti del gruppo di appartenenza e altri soggetti, stretti legami che ostacolino l'effettivo esercizio delle funzioni di vigilanza.
 

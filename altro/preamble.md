@@ -12,4 +12,4 @@ Vista la deliberazione del Consiglio dei Ministri, adottata nella riunione del 2
 
 Sulla proposta del Ministro dell'economia e delle finanze, di concerto con i Ministri di grazia e giustizia, delle finanze, dell'industria, del commercio e dell'artigianato, per il coordinamento delle politiche agricole, alimentari e forestali e per il coordinamento delle politiche comunitarie e gli affari regionali;
 
-E M A N A il seguente decreto legislativo:
+EMANA il seguente decreto legislativo:
