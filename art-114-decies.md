@@ -10,6 +10,6 @@
 
 4-bis. Gli istituti di pagamento comunitari, che ai sensi dei commi 1 e 4 prestano servizi di pagamento in Italia, concedono credito collegato all'emissione o alla gestione di carte di credito nel rispetto delle condizioni stabilite dalla Banca d'Italia. Quando queste ultime non ricorrono, l'esercizio di tale attivita' e' subordinato al rilascio dell'autorizzazione; si applica, in quanto compatibile, l'articolo 114-novies.
 
-5. Gli istituti di pagamento italiani possono stabilire succursali o prestare servizi di pagamento in uno Stato extracomunitario senza stabilirvi succursali previa autorizzazione della Banca d'Italia.
+5. Gli istituti di pagamento italiani possono stabilire succursali o prestare servizi di pagamento in uno Stato terzo senza stabilirvi succursali previa autorizzazione della Banca d'Italia.
 
 6. Il presente articolo si applica anche nel caso di operativita' transfrontaliera mediante l'impiego di agenti.

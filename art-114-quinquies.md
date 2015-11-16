@@ -34,10 +34,10 @@ c) siano individuati uno o piu' soggetti responsabili del patrimonio di cui alla
 
 a) in uno Stato comunitario, anche senza stabilirvi succursali, nel rispetto delle procedure fissate dalla Banca d'Italia;
 
-b) in uno Stato extracomunitario, anche senza stabilirvi succursali, previa autorizzazione della Banca d'Italia.
+b) in uno Stato terzo, anche senza stabilirvi succursali, previa autorizzazione della Banca d'Italia.
 
 7. Gli istituti di moneta elettronica con sede legale in un altro Stato comunitario, che intendono operare in Italia, possono operare nel territorio della Repubblica anche senza stabilirvi succursali dopo che la Banca d'Italia sia stata informata dall'autorita' competente dello Stato di appartenenza.
 
-8. L'emissione di moneta elettronica da parte di un istituto di moneta elettronica con sede legale in uno Stato extracomunitario e' subordinata all'apertura di una succursale in Italia autorizzata dalla Banca d'Italia ai sensi del presente articolo in presenza di condizioni corrispondenti a quelle del comma 1, lettere c), d), e) ed f). L'autorizzazione e' rilasciata, sentito il Ministero degli affari esteri, tenendo anche conto della condizione di reciprocita'.
+8. L'emissione di moneta elettronica da parte di un istituto di moneta elettronica con sede legale in uno Stato terzo e' subordinata all'apertura di una succursale in Italia autorizzata dalla Banca d'Italia ai sensi del presente articolo in presenza di condizioni corrispondenti a quelle del comma 1, lettere c), d), e) ed f). L'autorizzazione e' rilasciata, sentito il Ministero degli affari esteri, tenendo anche conto della condizione di reciprocita'.
 
 9. La Banca d'Italia detta disposizioni attuative del presente articolo.

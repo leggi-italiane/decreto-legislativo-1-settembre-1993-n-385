@@ -1,6 +1,6 @@
 ## Art. 95-quinquies. · Pubblicita' e informazione agli aventi diritto
 
-1. I provvedimenti di amministrazione straordinaria, di gestione provvisoria e di liquidazione coatta amministrativa adottati nei confronti di una banca italiana che abbia succursali o presti servizi in altri Stati comunitari sono pubblicati per estratto anche nella Gazzetta Ufficiale delle Comunita' europee e in due quotidiani a diffusione nazionale di ciascuno Stato ospitante.
+1. I provvedimenti di risanamento e di avvio della procedura di liquidazione coatta amministrativa adottati nei confronti di una banca italiana che abbia succursali o presti servizi in altri Stati comunitari sono pubblicati per estratto anche nella Gazzetta Ufficiale delle Comunita' europee e in due quotidiani a diffusione nazionale di ciascuno Stato ospitante.
 
 2. Le comunicazioni previste dall'articolo 86, commi 1, 2 e 8, ai soggetti che hanno la residenza, il domicilio o la sede legale in altro Stato comunitario devono indicare i termini e le modalita' di presentazione dei reclami previsti all'articolo 86, comma 4, e delle opposizioni previste dall'articolo 87, comma 1, nonche' le conseguenze del mancato rispetto dei termini.
 

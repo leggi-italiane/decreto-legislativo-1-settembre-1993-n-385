@@ -1,0 +1,19 @@
+## Art. 92-bis. · (Procedure prive di risorse liquide o con risorse insufficienti).
+
+1. Il presente articolo si applica quando la liquidazione coatta amministrativa e' priva di risorse liquide o queste sono stimate dai commissari insufficienti a soddisfare i crediti in prededuzione fino alla chiusura della procedura liquidatoria. Per clienti si intendono coloro che sono iscritti nella sezione separata dello stato passivo ai sensi dell'articolo 86, comma 6.
+
+2. L'autorita' di risoluzione italiana anticipa agli organi liquidatori, agli organi dell'amministrazione straordinaria e al commissario della gestione provvisoria che hanno preceduto la liquidazione coatta amministrativa le indennita' ad essi spettanti e, sulla base della relativa documentazione giustificativa, le spese per lo svolgimento dell'incarico. Le somme anticipate a questo titolo, comprensive degli interessi legali, sono recuperate sulle risorse finanziarie della procedura che si rendano successivamente disponibili, dopo l'eventuale rimborso dei clienti ai sensi del comma 4 e prima del pagamento degli altri crediti prededucibili.
+
+3. I commissari pagano, con priorita' rispetto a tutti gli altri crediti prededucibili, le spese necessarie per il funzionamento della procedura, per lo svolgimento delle attivita' di interesse dei clienti, per l'accertamento del passivo, per la conservazione e il realizzo dell'attivo, per l'esecuzione di riparti e restituzioni e per la chiusura della procedura. A questo fine, i commissari utilizzano, nel seguente ordine:
+
+a) le risorse liquide eventualmente disponibili della procedura;
+
+b) le risorse liquide o agevolmente liquidabili dei clienti, proporzionalmente al valore dei rispettivi patrimoni, fino ad un importo pari alla somma delle spese necessarie per lo svolgimento delle attivita' di interesse dei clienti medesimi e della quota parte ad essi riferibile delle altre spese;
+
+c) se le risorse dei clienti sono insufficienti, illiquide o di non agevole liquidazione, una somma che puo' essere anticipata dall'autorita' di risoluzione fino ad un importo massimo di euro 400.000 o, se superiore, fino al doppio delle indennita' degli organi liquidatori.
+
+4. Le somme anticipate ai sensi del comma 3, lettera c), comprensive degli interessi legali, sono recuperate sulle risorse liquide della procedura, con priorita' rispetto al pagamento degli altri crediti prededucibili, e poi su quelle dei clienti che si rendano successivamente disponibili, nei limiti stabiliti dal comma 3, lettera b). Le somme indicate al comma 3, lettera b), comprensive degli interessi legali, sono recuperate a beneficio dei clienti sulle risorse liquide della procedura che si rendano successivamente disponibili, prima del pagamento degli altri crediti prededucibili e dopo il rimborso di quanto anticipato dall'autorita' di risoluzione ai sensi del presente comma.
+
+5. Il pagamento dei crediti prededucibili e' effettuato previo parere favorevole del comitato di sorveglianza. Prima del pagamento, l'elenco di questi crediti e' comunicato dai commissari all'autorita' di risoluzione.
+
+6. Se le risorse utilizzabili ai sensi dei commi 2 e 3 sono insufficienti per la prosecuzione della procedura o non vi sono prospettive di utile realizzo dei beni e dei diritti della procedura o dei clienti, i commissari procedono alla pubblicazione nella Gazzetta Ufficiale della Repubblica Italiana e in uno o piu' quotidiani a diffusione nazionale o locale di un avviso contenente l'invito a presentare offerte vincolanti per l' acquisto dei beni e dei diritti residui della procedura o dei clienti. Al termine della procedura competitiva, i beni e i diritti sono assegnati, indipendentemente dall'importo offerto, al migliore offerente. Gli assegnatari subentrano nei giudizi relativi ai beni e ai diritti oggetto di cessione e i commissari sono estromessi su propria richiesta.

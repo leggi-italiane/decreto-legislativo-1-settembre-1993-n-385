@@ -1,1 +1,1 @@
-## Sezione V-bis · Responsabilita' per illecito amministrativo dipendente da reato
+## Sezione III · Liquidazione coatta amministrativa

@@ -1,1 +1,1 @@
-## Sezione II · Societa' del gruppo
+## Sezione IV · Sistemi di garanzia dei depositanti

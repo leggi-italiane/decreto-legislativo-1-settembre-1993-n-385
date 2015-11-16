@@ -1,1 +1,1 @@
-## Sezione IV · Sistemi di garanzia dei depositanti
+## Sezione I · Amministrazione straordinaria

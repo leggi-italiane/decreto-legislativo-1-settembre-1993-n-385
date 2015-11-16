@@ -1,1 +1,1 @@
-## Capo II · GRUPPO BANCARIO Sezione I Capogruppo
+## Sezione III-bis · Banche operanti in ambito comunitario

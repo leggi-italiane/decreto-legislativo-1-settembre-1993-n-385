@@ -1,6 +1,6 @@
 ## Art. 114-quater. · Istituti di moneta elettronica
 
-1. La Banca d'Italia iscrive in un apposito albo gli istituti di moneta elettronica autorizzati in Italia e le relative succursali nonche' le succursali in Italia degli istituti di moneta elettronica con sede legale in uno Stato comunitario o extracomunitario.
+1. La Banca d'Italia iscrive in un apposito albo gli istituti di moneta elettronica autorizzati in Italia e le relative succursali nonche' le succursali in Italia degli istituti di moneta elettronica con sede legale in uno Stato comunitario o terzo.
 
 2. Gli istituti di moneta elettronica trasformano immediatamente in moneta elettronica i fondi ricevuti dal richiedente; per la distribuzione e il rimborso della moneta elettronica possono avvalersi di persone fisiche o giuridiche che agiscano in loro nome.
 
