@@ -1,39 +1,55 @@
 ## Art. 96-bis. · Interventi
 
-1. I sistemi di garanzia effettuano i rimborsi nei casi di liquidazione coatta amministrativa delle banche autorizzate in Italia. Per le succursali di banche comunitarie operanti in Italia, che abbiano aderito in via integrativa a un sistema di garanzia italiano, i rimborsi hanno luogo nei casi in cui sia intervenuto il sistema di garanzia dello Stato di appartenenza. I sistemi di garanzia possono prevedere ulteriori casi e forme di intervento.
+1. I sistemi di garanzia tutelano i depositanti:
 
-2. I sistemi di garanzia tutelano i depositanti delle succursali comunitarie delle banche italiane; essi possono altresi' prevedere la tutela dei depositanti delle succursali extracomunitarie delle banche italiane.
+a) delle banche italiane aderenti, incluse le loro succursali comunitarie e, se previsto dallo statuto, le loro succursali extracomunitarie;
 
-3. Sono ammessi al rimborso i crediti relativi ai fondi acquisiti dalle banche con obbligo di restituzione, sotto forma di depositi o sotto altra forma, nonche' agli assegni circolari e agli altri titoli di credito ad essi assimilabili.
+b) delle succursali italiane delle banche extracomunitarie aderenti;
 
-4. Sono esclusi dalla tutela:
+c) delle succursali italiane delle banche comunitarie aderenti.
 
-a) i depositi e gli altri fondi rimborsabili al portatore;
+1-bis. I sistemi di garanzia:
 
-b) le obbligazioni e i crediti derivanti da accettazioni, paghero' cambiari ed operazioni in titoli;
+a) effettuano, nei limiti e secondo le modalita' indicati negli articoli 96-bis.1 e 96-bis.2, rimborsi nei casi di liquidazione coatta amministrativa delle banche italiane e delle succursali italiane di banche extracomunitarie; per le succursali di banche comunitarie operanti in Italia che abbiano aderito in via integrativa a un sistema di garanzia italiano, i rimborsi hanno luogo se e' intervenuto il sistema di garanzia dello Stato di appartenenza;
 
-c) il capitale sociale, le riserve e gli altri elementi patrimoniali della banca;
+b) contribuiscono al finanziamento della risoluzione delle banche italiane e delle succursali italiane di banche extracomunitarie secondo le modalita' e nei limiti previsti dal decreto legislativo 16 novembre 2015, n. 180;
 
-c-bis) gli strumenti finanziari disciplinati dal codice civile;
+c) se previsto dallo statuto, possono intervenire in operazioni di cessione di attivita', passivita', aziende, rami d'azienda, beni e rapporti giuridici individuabili in blocco di cui all'articolo 90, comma 2, se il costo dell'intervento non supera il costo che il sistema, secondo quanto ragionevolmente prevedibile in base alle informazioni disponibili al momento dell'intervento, dovrebbe sostenere per il rimborso dei depositi;
 
-d) i depositi derivanti da transazioni in relazione alle quali sia intervenuta una condanna per i reati previsti negli articoli 648-bis e 648-ter del codice penale;
+d) se previsto dallo statuto, possono effettuare interventi nei confronti di banche italiane e succursali italiane di banche extracomunitarie per superare lo stato di dissesto o di rischio di dissesto di cui all'articolo 17, comma 1, lettera a), del decreto legislativo 16 novembre 2015, n. 180.
 
-e) i depositi delle amministrazioni dello Stato, degli enti regionali, provinciali, comunali e degli altri enti pubblici territoriali;
+1-ter. Lo statuto del sistema di garanzia definisce modalita' e condizioni degli interventi di cui al comma 1-bis, lettera d), con particolare riguardo a:
 
-f) i depositi effettuati da banche in nome e per conto proprio, nonche' i crediti delle stesse;
+a) gli impegni che la banca beneficiaria dell'intervento deve assumere per rafforzare i propri presidi dei rischi anche al fine di non pregiudicare l'accesso dei depositanti ai depositi;
 
-g) i depositi delle societa' finanziarie e delle societa' di partecipazione finanziaria mista indicate nell'articolo 59, comma 1, lettere b) e b-bis), b), delle compagnie di assicurazione; degli organismi di investimento collettivo del risparmio; di altre societa' dello stesso gruppo bancario; degli istituti di moneta elettronica;
+b) la verifica sul rispetto degli impegni assunti dalla banca ai sensi della lettera a);
 
-h) i depositi, anche effettuati per interposta persona, dei componenti gli organi sociali e dell'alta direzione della banca o della capogruppo del gruppo bancario;
+c) il costo dell'intervento, che non supera il costo che il sistema, secondo quanto ragionevolmente prevedibile, dovrebbe sostenere per effettuare altri interventi nei casi previsti dalla legge o dallo statuto.
 
-i) i depositi, anche effettuati per interposta persona, dei titolari delle partecipazioni indicate nell'articolo 19;
+1-quater. L'intervento di cui al comma 1-bis, lettera d), puo' essere effettuato, se la Banca d'Italia ha accertato che:
 
-l) i depositi per i quali il depositante ha ottenuto dalla banca, a titolo individuale, tassi e condizioni che hanno concorso a deteriorare la situazione finanziaria della banca, in base a quanto accertato dai commissari liquidatori.
+a) non e' stata avviata un'azione di risoluzione ai sensi dell'articolo 1, comma 1, lettera f), del decreto legislativo 16 novembre 2015, n. 180\] e comunque non ne sussistono le condizioni; e
 
-5. Il limite di rimborso per ciascun depositante e' pari a 100.000 euro. La Banca d'Italia aggiorna tale limite per adeguarlo alle eventuali variazioni apportate dalla Commissione europea in funzione del tasso di inflazione.
+b) la banca beneficiaria dell'intervento e' in grado di versare i contributi straordinari ai sensi dell'articolo 96.2, comma 3.
 
-6. Sono ammessi al rimborso i crediti, non esclusi ai sensi del comma 4, che possono essere fatti valere nei confronti della banca in liquidazione coatta amministrativa, secondo quanto previsto dalla sezione III del presente titolo.
+1-quinquies. Dopo che il sistema di garanzia ha effettuato un intervento ai sensi del comma 1-bis, lettera d), le banche aderenti gli forniscono senza indugio, se necessario sotto forma di contributi straordinari, risorse pari a quelle utilizzate per l'intervento, se:
 
-7. Il rimborso e' effettuato entro venti giorni lavorativi dalla data in cui si producono gli effetti del provvedimento di liquidazione coatta ai sensi dell'articolo 83, comma 1. Il termine puo' essere prorogato dalla Banca d'Italia, in circostanze del tutto eccezionali per un periodo complessivo non superiore a 10 giorni lavorativi.
+a) la dotazione finanziaria del sistema si e' ridotta a meno del 25 per cento del livello-obiettivo di cui all'articolo 96.1, comma 1, o, se del caso, del diverso livello stabilito dal Ministro dell'economia e delle finanze ai sensi dell'articolo 96.1, comma 3; oppure
 
-8. I sistemi di garanzia subentrano nei diritti dei depositanti nei confronti della banca in liquidazione coatta amministrativa nei limiti dei rimborsi effettuati e, entro tali limiti, percepiscono i riparti erogati dalla liquidazione in via prioritaria rispetto ai depositanti destinatari dei rimborsi medesimi.
+b) la dotazione finanziaria del sistema si e' ridotta a meno di due terzi del livello-obiettivo di cui all'articolo 96.1, comma 1, o, se del caso, del diverso livello stabilito dal Ministro dell'economia e delle finanze ai sensi dell'articolo 96.1, comma 3, ed emerge la necessita' di effettuare il rimborso di depositi protetti.
+
+1-sexies. Finche' il livello-obiettivo di cui all'articolo 96.1, comma 1, o, se del caso, del diverso livello stabilito dal Ministro dell'economia e delle finanze ai sensi dell'articolo 96.1, comma 3 non e' raggiunto, le soglie di cui al comma 1-quinquies sono riferite all'effettiva dotazione finanziaria disponibile.
+
+2. COMMA ABROGATO DAL D.LGS. 15 FEBBRAIO 2016, N. 30.
+
+3. COMMA ABROGATO DAL D.LGS. 15 FEBBRAIO 2016, N. 30.
+
+4. COMMA ABROGATO DAL D.LGS. 15 FEBBRAIO 2016, N. 30.
+
+5. COMMA ABROGATO DAL D.LGS. 15 FEBBRAIO 2016, N. 30.
+
+6. COMMA ABROGATO DAL D.LGS. 15 FEBBRAIO 2016, N. 30.
+
+7. COMMA ABROGATO DAL D.LGS. 15 FEBBRAIO 2016, N. 30.
+
+8. COMMA ABROGATO DAL D.LGS. 15 FEBBRAIO 2016, N. 30.
