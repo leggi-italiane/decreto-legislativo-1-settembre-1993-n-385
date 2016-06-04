@@ -14,7 +14,7 @@ Se mancano o risultano inadeguati i provvedimenti di questa autorita'. L'Organis
 
 2. COMMA ABROGATO DAL D.LGS. 13 AGOSTO 2010, N. 141, COME MODIFICATO DAL D.LGS. 19 SETTEMBRE 2012, N. 169.
 
-3. E' disposta altresi' la cancellazione dagli elenchi di cui agli articoli 128-quater, comma 2, e 128-sexies, comma 2, ... nei seguenti casi:
+3. E' disposta altresi' la cancellazione dagli elenchi di cui agli articoli 128-quater, comma 2, e 128-sexies, comma 2, nei seguenti casi:
 
 a) perdita di uno dei requisiti richiesti per l'esercizio dell'attivita';
 
@@ -22,8 +22,10 @@ b) inattivita' protrattasi per oltre un anno salvo comprovati motivi;
 
 c) cessazione dell'attivita'.
 
+3-bis. Fatte salve le ipotesi disciplinate ai commi precedenti, la Banca d'Italia nell'esercizio delle proprie attribuzioni di vigilanza, individua le ulteriori ipotesi di revoca dell'abilitazione degli intermediari del credito (oppure di cancellazione dagli elenchi) per violazioni gravi e sistematiche delle disposizioni previste dal Titolo VI, Capo I-bis del decreto legislativo 1° settembre 1993, n. 385. Con decreto del Ministro dell'economia e delle finanze da adottarsi, sentita la Banca d'Italia, sono individuati i meccanismi di coordinamento per garantire l'efficiente espletamento dei procedimenti di irrogazione delle sanzioni di competenza delle Autorita' di vigilanza di settore.
+
 4. L'agente in attivita' finanziaria e il mediatore creditizio cancellati ai sensi del comma 1 possono richiedere una nuova iscrizione purche' siano decorsi cinque anni dalla pubblicazione della cancellazione.
 
-5. ..., in caso di necessita' e urgenza, puo' essere disposta in via cautelare la sospensione dagli elenchi previsti dagli articoli 128-quater e 128-sexies per un periodo massimo di otto mesi, qualora sussistano precisi elementi che facciano presumere gravi violazioni di norme legislative o amministrative che regolano l'attivita' di agenzia in attivita' finanziaria o di mediazione creditizia.
+5. In caso di necessita' e urgenza, puo' essere disposta in via cautelare la sospensione dagli elenchi previsti dagli articoli 128-quater e 128-sexies per un periodo massimo di otto mesi, qualora sussistano precisi elementi che facciano presumere gravi violazioni di norme legislative o amministrative che regolano l'attivita' di agenzia in attivita' finanziaria o di mediazione creditizia.
 
-6. l'Organismo annota negli elenchi i provvedimenti adottati ai sensi del comma 1, lettere b) e c).
+6. l'Organismo annota negli elenchi i provvedimenti adottati ai sensi del comma 1, lettere b) e c) e del comma 3-bis.

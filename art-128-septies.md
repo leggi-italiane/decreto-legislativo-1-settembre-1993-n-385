@@ -1,6 +1,6 @@
 ## Art. 128-septies. · Requisiti per l'iscrizione nell'elenco dei mediatori creditizi
 
-1. L'iscrizione nell'elenco di cui all'articolo 128-sexies, comma 2, e' subordinata al ricorrere dei seguenti requisiti:
+1. L'iscrizione nell'elenco di cui all'articolo 128-sexies, comma 2 , ovvero nella sezione speciale di cui all'articolo 128-sexies, comma 2-bis,, e' subordinata al ricorrere dei seguenti requisiti:
 
 a) forma di societa' per azioni, di societa' in accomandita per azioni, di societa' a responsabilita' limitata o di societa' cooperativa;
 
