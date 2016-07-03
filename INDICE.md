@@ -62,6 +62,7 @@
 - [Art. 46. · Finanziamenti alle imprese: costituzione di privilegi](art-046.md)
 - [Art. 47. · (Finanziamenti agevolati e gestione di fondi pubblici).](art-047.md)
 - [Art. 48. · (Credito su pegno).](art-048.md)
+- [Art. 48-bis. · (Finanziamento alle imprese garantito da trasferimento di bene immobile sospensivamente condizionato).](art-048-bis.md)
 - [Capo VII · ASSEGNI CIRCOLARI E DECRETO INGIUNTIVO](altro/chp_XIII.md)
 - [Art. 49. · Assegni circolari](art-049.md)
 - [Art. 50. · Decreto ingiuntivo](art-050.md)
