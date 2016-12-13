@@ -4,6 +4,8 @@
 
 2. Non si puo' dar corso all'iscrizione nel registro delle imprese degli atti che deliberano o dichiarano lo scioglimento della societa' se non consti l'accertamento di cui al comma 1.
 
-3. L'iscrizione di cui al comma 2 comporta la decadenza dall'autorizzazione all'attivita' bancaria. La decadenza non impedisce, previa autorizzazione della Banca d'Italia, la prosecuzione di attivita' ai sensi dell'articolo 2487 del codice civile.
+3. L'iscrizione di cui al comma 2 comporta la decadenza dall'autorizzazione all'attivita' bancaria a decorrere dal termine fissato dalla Banca d'Italia nell'accertamento di cui al comma 1.
+
+La decadenza non impedisce, previa autorizzazione della Banca d'Italia, la prosecuzione di attivita' ai sensi dell'articolo 2487 del codice civile.
 
 4. Nei confronti della societa' in liquidazione restano fermi i poteri delle autorita' creditizie previsti nel presente decreto.

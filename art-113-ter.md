@@ -12,11 +12,13 @@ amministrativi, dell'assemblea straordinaria, dei commissari di cui all'articolo
 
 2. Il provvedimento di revoca e' pubblicato per estratto nella Gazzetta Ufficiale della Repubblica Italiana; della intervenuta revoca l'intermediario finanziario deve dare idonea evidenza nelle comunicazioni alla clientela e in ogni altra opportuna sede.
 
-3. La revoca dell'autorizzazione costituisce causa di scioglimento della societa'. Entro sessanta giorni dalla comunicazione del provvedimento di revoca, l'intermediario finanziario comunica alla Banca d'Italia il programma di liquidazione della societa'. La Banca d'Italia puo' autorizzare, anche contestualmente alla revoca, l'esercizio provvisorio di attivita' ai sensi dell'articolo 2487 del codice civile. L'organo liquidatore trasmette alla Banca d'Italia riferimenti periodici sullo stato di avanzamento della liquidazione. Nei confronti della societa' in liquidazione restano fermi i poteri delle autorita' creditizie previsti nel presente decreto legislativo.
+3. La revoca dell'autorizzazione costituisce causa di scioglimento della societa'. Entro sessanta giorni dalla comunicazione del provvedimento di revoca, l'intermediario finanziario comunica alla Banca d'Italia il programma di liquidazione della societa'. La Banca d'Italia puo' autorizzare, anche contestualmente alla revoca, l'esercizio provvisorio di attivita' ai sensi dell'articolo 2487 del codice civile. L'organo liquidatore trasmette alla Banca d'Italia riferimenti periodici sullo stato di avanzamento della liquidazione.
+
+Nei confronti della societa' in liquidazione restano fermi i poteri delle autorita' creditizie previsti nel presente decreto legislativo.
 
 3-bis. Ove la Banca d'Italia accerti, in sede di revoca dell'autorizzazione o successivamente, la mancata sussistenza dei presupposti per un regolare svolgimento della procedura di liquidazione, e' disposta la liquidazione coatta amministrativa ai sensi del titolo IV, capo I, sezione III.
 
-4. Agli intermediari finanziari si applicano l'articolo 96-quinquies, fatto salvo quanto previsto dal comma 3, e l'articolo 97.
+4. Agli intermediari finanziari si applicano l'articolo 96-quinquies ... e l'articolo 97.
 
 5. COMMA ABROGATO DAL D.LGS. 16 NOVEMBRE 2015, N. 181.
 
