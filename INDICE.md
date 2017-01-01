@@ -199,6 +199,7 @@
 - [Art. 109. · Vigilanza consolidata](art-109.md)
 - [Art. 110. · Rinvio](art-110.md)
 - [Art. 111. · Microcredito](art-111.md)
+- [Art. 111-bis. · (Finanza etica e sostenibile).](art-111-bis.md)
 - [Art. 112. · Altri soggetti operanti nell'attivita' di concessione di finanziamenti](art-112.md)
 - [Art. 112-bis. · Organismo per la tenuta dell'elenco dei confidi](art-112-bis.md)
 - [Art. 113. · (Controlli sull'elenco previsto dall'articolo 111).](art-113.md)
