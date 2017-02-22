@@ -10,7 +10,7 @@ c) le societa' bancarie, finanziarie e strumentali controllate dalla capogruppo,
 
 c-bis) eventuali sottogruppi territoriali facenti capo a una banca costituita in forma di societa' per azioni sottoposta a direzione e coordinamento della capogruppo di cui alla lettera a) e composti dalle altre societa' di cui alle lettere b) e c).
 
-1-bis. Le banche di credito cooperativo aventi sede legale nelle province autonome di Trento e di Bolzano possono rispettivamente costituire autonomi gruppi bancari cooperativi composti solo da banche aventi sede e operanti esclusivamente nella medesima provincia autonoma, tra cui la corrispondente banca capogruppo, la quale adotta una delle forme di cui all'articolo 14, comma 1, lettera a); il requisito minimo di patrimonio netto e' stabilito dalla Banca d'Italia ai sensi del comma 7-bis.
+1-bis. Le banche di credito cooperativo aventi sede legale nelle province autonome di Trento e di Bolzano possono rispettivamente costituire autonomi gruppi bancari cooperativi composti solo da banche aventi sede e operanti esclusivamente nella medesima provincia autonoma e che comunque non abbiano piu' di due sportelli siti in province limitrofe, tra cui la corrispondente banca capogruppo, la quale adotta una delle forme di cui all'articolo 14, comma 1, lettera a); il requisito minimo di patrimonio netto e' stabilito dalla Banca d'Italia ai sensi del comma 7-bis.
 
 2. Lo statuto della capogruppo indica il numero massimo delle azioni con diritto di voto che possono essere detenute da ciascun socio, direttamente o indirettamente, ai sensi dell'articolo 22, comma 1.
 
@@ -52,4 +52,4 @@ b) al contenuto minimo del contratto di cui al comma 3, alle caratteristiche del
 
 c) ai requisiti specifici, compreso il requisito minimo di patrimonio netto della capogruppo, relativi ai gruppi bancari cooperativi previsti dal comma 1-bis.
 
-8. Al gruppo bancario cooperativo si applicano, in quanto compatibili, le disposizioni del Titolo III, Capo II
+8. Al gruppo bancario cooperativo si applicano, in quanto compatibili, le disposizioni del Titolo III, Capo II.
