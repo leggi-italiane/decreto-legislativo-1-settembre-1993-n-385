@@ -6,4 +6,4 @@
 
 3. Fermo restando quanto previsto dall'articolo 5, comma 1, del decreto legislativo 4 marzo 2010, n. 28, le disposizioni di cui ai commi 1 e 2 non pregiudicano per il cliente il ricorso a ogni altro mezzo di tutela previsto dall'ordinamento.
 
-3-bis. La Banca d'Italia, quando riceve un reclamo da parte della clientela dei soggetti di cui al comma 1, indica al reclamante la possibilita' di adire i sistemi previsti dal presente articolo.
+3-bis. La Banca d'Italia, quando riceve un esposto da parte della clientela dei soggetti di cui al comma 1, indica all'esponente la possibilita' di adire i sistemi previsti dal presente articolo.

@@ -1,0 +1,5 @@
+## Art. 126-quaterdecies. · Conti di pagamento offerti in un pacchetto insieme ad altri prodotti
+
+1. Quando il conto di pagamento e' offerto congiuntamente ad altri prodotti o servizi diversi da quelli menzionati all'articolo 126-decies, comma 3, lettera a), come parte di un pacchetto, il prestatore di servizi di pagamento comunica al consumatore se l'acquisto del conto di pagamento e' condizionato alla sottoscrizione dei prodotti o servizi offerti congiuntamente. Nel caso in cui sia consentito l'acquisto separato, il prestatore di servizi di pagamento fornisce separatamente al consumatore le informazioni relative ai prodotti o servizi offerti congiuntamente, in conformita' alla disciplina eventualmente applicabile a ciascuno di essi e specificando almeno i costi e le spese relativi a ciascuno dei prodotti e servizi offerti con il pacchetto che possono essere acquistati separatamente.
+
+2. E' fatto salvo quanto stabilito dall'articolo 21, comma 3-bis, del decreto legislativo 6 settembre 2005, n. 206, e dall'articolo 120-octiesdecies
