@@ -4,13 +4,31 @@
 
 a) il richiamo scritto;
 
-b) la sospensione dall'esercizio dell'attivita' per un periodo non inferiore a sei mesi e non superiore a un anno;
+b) la sospensione dall'esercizio dell'attivita' per un periodo non inferiore a dieci giorni e non superiore a un anno;
 
 c) la cancellazione dagli elenchi previsti dagli articoli 128-quater,comma 2 e 128-sexies, comma 2.
 
-1-bis. In caso di inosservanza da parte del punto di contatto centrale, ovvero, nel caso in cui non deve essere istituito, da parte degli agenti previsti dall'articolo 128-quater, comma 7, degli obblighi derivanti dalle disposizioni nazionali ad essi applicabili, l'Organismo ne da' comunicazione all'autorita' del Paese d'origine.
+1-bis. L'organismo, quando applica al punto di contatto centrale di cui all'articolo 1, comma 2, lettera ii) del decreto legislativo 21 novembre 2007, n. 231, e successive modificazioni, la sanzione per le violazioni gravi, ripetute o sistematiche ovvero plurime degli obblighi di cui all'articolo 45 del medesimo decreto ovvero per la violazione dell'obbligo di cui all'articolo 128-quater, comma 7-bis ne da' comunicazione alla Banca d'Italia per l'adozione dei provvedimenti di competenza, ivi compresi quelli adottati ai sensi dell'articolo 48, paragrafo 4 della direttiva (UE) 2015/849
 
-Se mancano o risultano inadeguati i provvedimenti di questa autorita'. L'Organismo informa il Ministero dell'economia e delle finanze che, sentito il Ministero degli affari esteri, puo' vietare ai suddetti agenti di intraprendere nuove operazioni nel territorio della Repubblica, dandone comunicazione all'autorita' del Paese d'origine.
+1-ter. Nella determinazione delle sanzioni di cui al comma 1, l'Organismo considera ogni circostanza rilevante e, in particolare, le seguenti, ove pertinenti:
+
+a) la gravita' e la durata della violazione;
+
+b) il grado di responsabilita';
+
+c) la capacita' finanziaria del responsabile della violazione;
+
+d) l'entita' del vantaggio ottenuto o delle perdite evitate attraverso la violazione, nella misura in cui sia determinabile;
+
+e) i pregiudizi cagionati a terzi attraverso la violazione;
+
+f) il livello di cooperazione del responsabile della violazione con l'Organismo;
+
+g) le precedenti violazioni delle disposizioni che regolano l'attivita' di agenzia in attivita' finanziaria, di mediazione creditizia e di consulenza del credito.
+
+h) le potenziali conseguenze sistemiche della violazione;
+
+i) le misure adottate dal responsabile della violazione, successivamente alla violazione stessa, al fine di evitare, in futuro, il suo ripetersi.
 
 2. COMMA ABROGATO DAL D.LGS. 13 AGOSTO 2010, N. 141, COME MODIFICATO DAL D.LGS. 19 SETTEMBRE 2012, N. 169.
 
