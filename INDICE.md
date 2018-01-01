@@ -17,6 +17,7 @@
 - [Art. 10. · Attivita' bancaria](art-010.md)
 - [Art. 11. · Raccolta del risparmio](art-011.md)
 - [Art. 12. · Obbligazioni e titoli di deposito emessi dalle banche](art-012.md)
+- [Art. 12-bis. · (Strumenti di debito chirografario di secondo livello).](art-012-bis.md)
 - [Capo II · AUTORIZZAZIONE ALL'ATTIVITA' BANCARIA, SUCCURSALI E LIBERA PRESTAZIONE DI SERVIZI](altro/chp_IV.md)
 - [Art. 13. · Albo](art-013.md)
 - [Art. 14. · Autorizzazione all'attivita' bancaria](art-014.md)
