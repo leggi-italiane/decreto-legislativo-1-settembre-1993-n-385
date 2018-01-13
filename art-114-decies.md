@@ -2,11 +2,11 @@
 
 1. Gli istituti di pagamento italiani possono stabilire succursali nel territorio della Repubblica e degli altri Stati comunitari nel rispetto delle procedure fissate dalla Banca d'Italia.
 
-2. Gli istituti di pagamento comunitari possono stabilire succursali nel territorio della Repubblica. Il primo insediamento e' preceduto da una comunicazione alla Banca d'Italia da parte dell'autorita' competente dello Stato di appartenenza.
+2. Gli istituti di pagamento comunitari possono stabilire succursali nel territorio della Repubblica. Il primo insediamento e' preceduto da una comunicazione alla Banca d'Italia da parte dell'autorita' competente dello Stato di origine.
 
-3. Gli istituti di pagamento italiani possono prestare i servizi di pagamento ammessi al mutuo riconoscimento in uno Stato comunitario senza stabilirvi succursali, nel rispetto delle procedure fissate dalla Banca d'Italia.
+3. Gli istituti di pagamento italiani possono prestare i servizi di pagamento in un altro Stato comunitario senza stabilirvi succursali, nel rispetto delle procedure fissate dalla Banca d'Italia.
 
-4. Gli istituti di pagamento comunitari possono prestare i servizi di pagamento nel territorio della Repubblica senza stabilirvi succursali dopo che la Banca d'Italia sia stata informata dall'autorita' competente dello Stato di appartenenza.
+4. Gli istituti di pagamento comunitari possono prestare i servizi di pagamento nel territorio della Repubblica senza stabilirvi succursali dopo che la Banca d'Italia sia stata informata dall'autorita' competente dello Stato di origine.
 
 4-bis. Gli istituti di pagamento comunitari, che ai sensi dei commi 1 e 4 prestano servizi di pagamento in Italia, concedono credito collegato all'emissione o alla gestione di carte di credito nel rispetto delle condizioni stabilite dalla Banca d'Italia. Quando queste ultime non ricorrono, l'esercizio di tale attivita' e' subordinato al rilascio dell'autorizzazione; si applica, in quanto compatibile, l'articolo 114-novies.
 

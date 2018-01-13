@@ -4,7 +4,7 @@
 
 a) sia adottata la forma di societa' per azioni, di societa' in accomandita per azioni, di societa' a responsabilita' limitata o di societa' cooperativa;
 
-b) la sede legale e la direzione generale siano situate nel territorio della Repubblica;
+b) la sede legale e la direzione generale siano situate nel territorio della Repubblica ove e' svolta almeno una parte dell'attivita' soggetta ad autorizzazione;
 
 c) il capitale versato sia di ammontare non inferiore a quello determinato dalla Banca d'Italia;
 
@@ -15,6 +15,8 @@ e) sussistano i presupposti per il rilascio dell'autorizzazione prevista dall'ar
 e-bis) i soggetti che svolgono funzioni di amministrazione, direzione e controllo siano idonei, secondo quanto previsto ai sensi dell'articolo 114-quinquies.3;
 
 f) non sussistano, tra gli istituti di moneta elettronica o i soggetti del gruppo di appartenenza e altri soggetti, stretti legami che ostacolino l'effettivo esercizio delle funzioni di vigilanza.
+
+1-bis. Fermo restando quanto previsto dal comma 1, agli istituti di moneta elettronica che intendono prestare il servizio di disposizione di ordini di pagamento si applica l'articolo 114-novies, comma 1-bis.
 
 2. La Banca d'Italia nega l'autorizzazione quando dalla verifica delle condizioni indicate nel comma 1 non risulti garantita la sana e prudente gestione ovvero il regolare funzionamento del sistema dei pagamenti.
 
@@ -32,12 +34,12 @@ c) siano individuati uno o piu' soggetti responsabili del patrimonio di cui alla
 
 6. Gli istituti di moneta elettronica italiani possono operare:
 
-a) in uno Stato comunitario, anche senza stabilirvi succursali, nel rispetto delle procedure fissate dalla Banca d'Italia;
+a) in un altro Stato comunitario, anche senza stabilirvi succursali, nel rispetto delle procedure fissate dalla Banca d'Italia;
 
 b) in uno Stato terzo, anche senza stabilirvi succursali, previa autorizzazione della Banca d'Italia.
 
-7. Gli istituti di moneta elettronica con sede legale in un altro Stato comunitario, che intendono operare in Italia, possono operare nel territorio della Repubblica anche senza stabilirvi succursali dopo che la Banca d'Italia sia stata informata dall'autorita' competente dello Stato di appartenenza.
+7. Gli istituti di moneta elettronica con sede legale in un altro Stato comunitario ... possono operare nel territorio della Repubblica anche senza stabilirvi succursali dopo che la Banca d'Italia sia stata informata dall'autorita' competente dello Stato di origine.
 
-8. L'emissione di moneta elettronica da parte di un istituto di moneta elettronica con sede legale in uno Stato terzo e' subordinata all'apertura di una succursale in Italia autorizzata dalla Banca d'Italia ai sensi del presente articolo in presenza di condizioni corrispondenti a quelle del comma 1, lettere c), d), e) ed f). L'autorizzazione e' rilasciata, sentito il Ministero degli affari esteri, tenendo anche conto della condizione di reciprocita'.
+8. Gli istituti di moneta elettronica con sede legale in uno Stato terzo possono operare nel territorio della Repubblica a condizione che stabiliscano una succursale in Italia autorizzata dalla Banca d'Italia ai sensi del presente articolo in presenza di condizioni corrispondenti a quelle del comma 1, lettere c), d), e) ed f). L'autorizzazione e' rilasciata, sentito il Ministero degli affari esteri, tenendo anche conto della condizione di reciprocita'.
 
 9. La Banca d'Italia detta disposizioni attuative del presente articolo.
