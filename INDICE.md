@@ -229,7 +229,7 @@
 - [Art. 114-quaterdecies. · (Vigilanza)](art-114-quaterdecies.md)
 - [Art. 114-quinquiesdecies. · (Scambio di informazioni)](art-114-quinquiesdecies.md)
 - [Art. 114-sexiesdecies. · (Deroghe)](art-114-sexiesdecies.md)
-- [Art. 114-septiesdecies. · (Prestatori del servizio di informazione sui conti).](art-114-septiesdecies.md)
+- [Art. 114-septiesdecies. · (Prestatori del servizio di informazione sui conti)](art-114-septiesdecies.md)
 - [Art. 114-octiesdecies. · (Apertura e mantenimento di conti di pagamento presso una banca).](art-114-octiesdecies.md)
 - [XXXV](altro/chp_XXXV.md)
 - [Art. 115. · Ambito di applicazione](art-115.md)
