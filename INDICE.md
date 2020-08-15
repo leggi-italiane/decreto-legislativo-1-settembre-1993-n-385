@@ -115,7 +115,7 @@
 - [Art. 69-quaterdecies. · (Approvazione dell'accordo da parte dell'assemblea dei soci e concessione del sostegno).](art-069-quaterdecies.md)
 - [Art. 69-quinquiesdecies. · (Condizioni per il sostegno).](art-069-quinquiesdecies.md)
 - [Art. 69-sexiesdecies. · (Opposizione della Banca d'Italia e comunicazioni).](art-069-sexiesdecies.md)
-- [Art. 69-septiesdecies. · (Norme applicabili e disposizioni di attuazione).](art-069-septiesdecies.md)
+- [Art. 69-septiesdecies. · (Norme applicabili e disposizioni di attuazione)](art-069-septiesdecies.md)
 - [Capo I · BANCHE Sezione 01-I Misure di intervento precoce](altro/chp_XXI.md)
 - [Art. 69-octiesdecies. · (Presupposti).](art-069-octiesdecies.md)
 - [Art. 69-noviesdecies. · (Attuazione del piano di risanamento e altre misure).](art-069-noviesdecies.md)
