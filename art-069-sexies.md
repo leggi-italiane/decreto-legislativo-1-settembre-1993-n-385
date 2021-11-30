@@ -1,6 +1,6 @@
-## Art. 69-sexies. · (Valutazione dei piani di risanamento individuali e di gruppo).
+## Art. 69-sexies. · (Valutazione dei piani di risanamento individuali e di gruppo)
 
-1. La Banca d'Italia, entro sei mesi dalla presentazione del piano di risanamento e sentite, per le succursali significative, le autorita' competenti degli Stati comunitari in cui esse siano stabilite, verifica la completezza e adeguatezza del piano in conformita' dei criteri indicati nelle pertinenti disposizioni dell'Unione europea.
+1. La Banca d'Italia, entro sei mesi dalla presentazione del piano di risanamento e sentite, per le succursali significative, le autorita' competenti degli Stati dell'Unione europea in cui esse siano stabilite, verifica la completezza e adeguatezza del piano in conformita' dei criteri indicati nelle pertinenti disposizioni dell'Unione europea.
 
 2. Il piano di risanamento e' trasmesso all'autorita' di risoluzione per la formulazione di eventuali raccomandazioni sui profili rilevanti per la risoluzione della banca o del gruppo bancario.
 

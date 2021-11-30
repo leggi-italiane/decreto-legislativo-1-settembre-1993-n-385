@@ -1,1 +1,1 @@
-## Sezione III · Disposizioni comuni
+## Sezione II · Societa' del gruppo

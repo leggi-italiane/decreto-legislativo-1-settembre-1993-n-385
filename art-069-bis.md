@@ -18,7 +18,7 @@ f) «provvedimenti di risanamento»: i provvedimenti con cui sono disposte:
 
 2) le misure previste nei Capi II, III e IV del Titolo IV, del decreto legislativo \[di recepimento della direttiva 2014/59/UE\];
 
-3) le misure, equivalenti a quelle indicate ai numeri 1) e 2), adottate da autorita' di altri Stati comunitari;
+3) le misure, equivalenti a quelle indicate ai numeri 1) e 2), adottate da autorita' di altri Stati dell'Unione europea;
 
 g) «risoluzione»: la procedura di cui all'articolo 1, comma 1, lettera uu) del decreto legislativo \[di recepimento della direttiva 2014/59/UE\]
 
@@ -26,4 +26,4 @@ h) «sistema di tutela istituzionale»: un accordo riconosciuto dalla Banca d'It
 
 i) «sostegno finanziario pubblico straordinario»: gli aiuti di Stato e i sostegni finanziari pubblici di cui all'articolo 1, comma 1, lettera mmm), del decreto legislativo \[di recepimento della direttiva 2014/59/UE\];
 
-l) «succursale significativa»: una succursale di una banca in uno Stato comunitario considerata significativa dalla Banca d'Italia.
+l) «succursale significativa»: una succursale di una banca in uno Stato dell'Unione europea considerata significativa dalla Banca d'Italia.

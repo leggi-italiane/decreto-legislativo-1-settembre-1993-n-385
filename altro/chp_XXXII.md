@@ -1,1 +1,1 @@
-## TITOLO V · SOGGETTI OPERANTI NEL SETTORE FINANZIARIO
+## Sezione III · Disposizioni comuni

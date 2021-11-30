@@ -1,1 +1,1 @@
-## Sezione IV · Sistemi di garanzia dei depositanti
+## Sezione III-bis · Banche operanti in ambito comunitario

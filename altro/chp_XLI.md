@@ -1,1 +1,1 @@
-## Sezione II · Trasferimento dei servizi di pagamento connessi al conto di pagamento
+## Sezione I · Trasparenza e comparabilita' delle spese

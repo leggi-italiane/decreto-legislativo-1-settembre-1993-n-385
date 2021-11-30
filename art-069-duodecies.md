@@ -1,6 +1,6 @@
-## Art. 69-duodecies. · (Accordo di gruppo).
+## Art. 69-duodecies. · (Accordo di gruppo)
 
-1. Una banca italiana o societa' italiana capogruppo di un gruppo bancario, le societa' italiane ed estere appartenenti al gruppo bancario e le altre societa' incluse nella vigilanza consolidata indicate nell'articolo 69-ter, comma 1, lettera c), possono concludere un accordo per fornirsi sostegno finanziario per il caso in cui si realizzino per una di esse i presupposti dell'intervento precoce ai sensi dell'articolo 69-octiesdecies e siano soddisfatte le condizioni indicate nel presente capo.
+1. La capogruppo di un gruppo bancario, le societa' italiane ed estere appartenenti al gruppo bancario e le altre societa' incluse nella vigilanza consolidata indicate nell'articolo 69-ter, comma 1, lettera c), possono concludere un accordo per fornirsi sostegno finanziario per il caso in cui si realizzino per una di esse i presupposti dell'intervento precoce ai sensi dell'articolo 69-octiesdecies e siano soddisfatte le condizioni indicate nel presente capo. Il medesimo accordo puo' essere concluso anche dalle societa' indicate all'articolo 69.2 con le societa' da essa controllate e le altre societa' soggette a vigilanza su base consolidata in un altro Stato dell'Unione europea.
 
 2. Fermo restando quanto previsto dal capo IX del titolo V del libro V del codice civile, il presente capo non si applica:
 
@@ -22,4 +22,4 @@ c) l'accordo indica i criteri di calcolo per determinare, al momento in cui il s
 
 6. L'accordo di sostegno finanziario di gruppo non puo' essere concluso se, al momento della sua conclusione, per una delle parti dell'accordo sussistono, a giudizio dell'autorita' competente, i presupposti dell'intervento precoce.
 
-7. Nessun diritto, pretesa o azione derivante dall'accordo puo' essere esercitato da soggetti diversi dalle parti, neppure ai sensi dell'articolo 2900 del codice civile
+7. Nessun diritto, pretesa o azione derivante dall'accordo puo' essere esercitato da soggetti diversi dalle parti, neppure ai sensi dell'articolo 2900 del codice civile.

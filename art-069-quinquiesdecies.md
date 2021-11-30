@@ -1,4 +1,4 @@
-## Art. 69-quinquiesdecies. · (Condizioni per il sostegno).
+## Art. 69-quinquiesdecies. · (Condizioni per il sostegno)
 
 1. Il sostegno finanziario previsto dall'accordo e' concesso se sono soddisfatte tutte le seguenti condizioni:
 
@@ -12,8 +12,8 @@ d) vi e' la ragionevole aspettativa, sulla base delle informazioni a disposizion
 
 e) la concessione del sostegno finanziario non mette a repentaglio la liquidita' o solvibilita' della societa' del gruppo che lo fornisce;
 
-f) la concessione del sostegno finanziario non minaccia la stabilita' del sistema finanziario, in particolare nello Stato comunitario in cui ha sede la societa' del gruppo che fornisce il sostegno;
+f) la concessione del sostegno finanziario non minaccia la stabilita' del sistema finanziario, in particolare nello Stato dell'Unione europea in cui ha sede la societa' del gruppo che fornisce il sostegno;
 
 g) la societa' del gruppo che fornisce il sostegno rispetta, nel momento in cui lo fornisce, i requisiti in materia di capitale, liquidita', grandi esposizioni e gli altri requisiti specifici eventualmente imposti in conformita' del Regolamento (UE) n. 575/2013 e delle disposizioni di attuazione della direttiva 2013/36/UE, e la concessione del sostegno finanziario non e' tale da determinare la violazione di questi requisiti da parte della societa', fatta eccezione per il caso in cui l'autorita' competente per la vigilanza sulla societa' abbia autorizzato una temporanea deroga a tali requisiti;
 
-h) la concessione del sostegno finanziario non pregiudica la risolvibilita' della societa' del gruppo che lo fornisce
+h) la concessione del sostegno finanziario non pregiudica la risolvibilita' della societa' del gruppo che lo fornisce.

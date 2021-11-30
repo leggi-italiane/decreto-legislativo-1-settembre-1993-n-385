@@ -1,8 +1,8 @@
-## Art. 69-quater. · (Piani di risanamento).
+## Art. 69-quater. · (Piani di risanamento)
 
 1. Le banche si dotano di un piano di risanamento individuale che preveda l'adozione di misure volte al riequilibrio della situazione patrimoniale e finanziaria in caso di suo significativo deterioramento. Il piano riguarda, se di interesse non trascurabile per il risanamento della banca, anche le societa' italiane ed estere incluse nella vigilanza consolidata indicate nell'articolo 69-ter, comma 1, lettera c).
 
-2. Non sono tenute a dotarsi di piani di risanamento le banche appartenenti a un gruppo bancario, salvo che cio' non sia loro specificamente richiesto dalla Banca d'Italia. Per le banche sottoposte a vigilanza consolidata in un altro Stato comunitario, la richiesta di piani individuali e' effettuata in conformita' dell'articolo 69-septies.
+2. Non sono tenute a dotarsi di piani di risanamento le banche appartenenti a un gruppo bancario, salvo che cio' non sia loro specificamente richiesto dalla Banca d'Italia. Per le banche sottoposte a vigilanza consolidata in un altro Stato dell'Unione europea, la richiesta di piani individuali e' effettuata in conformita' dell'articolo 69-septies.
 
 3. Fatto salvo l'articolo 69-decies, il piano di risanamento contiene le informazioni richieste da provvedimenti di carattere generale e particolare della Banca d'Italia e da regolamenti della Commissione europea.
 

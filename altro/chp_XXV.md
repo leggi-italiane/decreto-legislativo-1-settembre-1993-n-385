@@ -1,1 +1,1 @@
-## Sezione III-bis · Banche operanti in ambito comunitario
+## Sezione III · Liquidazione coatta amministrativa
