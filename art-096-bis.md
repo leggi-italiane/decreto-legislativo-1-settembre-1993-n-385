@@ -16,7 +16,7 @@ b) contribuiscono al finanziamento della risoluzione delle banche italiane e del
 
 c) se previsto dallo statuto, possono intervenire in operazioni di cessione di attivita', passivita', aziende, rami d'azienda, beni e rapporti giuridici individuabili in blocco di cui all'articolo 90, comma 2, se il costo dell'intervento non supera il costo che il sistema, secondo quanto ragionevolmente prevedibile in base alle informazioni disponibili al momento dell'intervento, dovrebbe sostenere per il rimborso dei depositi;
 
-d) se previsto dallo statuto, possono effettuare interventi nei confronti di banche italiane e succursali italiane di banche extracomunitarie per superare lo stato di dissesto o di rischio di dissesto di cui all'articolo 17, comma 1, lettera a), del decreto legislativo 16 novembre 2015, n. 180.
+d) se previsto dallo statuto, possono effettuare interventi nei confronti di banche italiane e succursali italiane di banche extracomunitarie per prevenire o superare lo stato di dissesto o di rischio di dissesto di cui all'articolo 17, comma 1, lettera a), del decreto legislativo 16 novembre 2015, n. 180.
 
 1-ter. Lo statuto del sistema di garanzia definisce modalita' e condizioni degli interventi di cui al comma 1-bis, lettera d), con particolare riguardo a:
 
@@ -30,7 +30,7 @@ c) il costo dell'intervento, che non supera il costo che il sistema, secondo qua
 
 a) non e' stata avviata un'azione di risoluzione ai sensi dell'articolo 1, comma 1, lettera f), del decreto legislativo 16 novembre 2015, n. 180\] e comunque non ne sussistono le condizioni; e
 
-b) la banca beneficiaria dell'intervento e' in grado di versare i contributi straordinari ai sensi dell'articolo 96.2, comma 3.
+b) le banche aderenti al sistema di garanzia cui aderisce la banca beneficiaria dell'intervento sono in grado di versare i contributi straordinari ai sensi dell'articolo 96.2, comma 3.
 
 1-quinquies. Dopo che il sistema di garanzia ha effettuato un intervento ai sensi del comma 1-bis, lettera d), le banche aderenti gli forniscono senza indugio, se necessario sotto forma di contributi straordinari, risorse pari a quelle utilizzate per l'intervento, se:
 

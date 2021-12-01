@@ -12,9 +12,9 @@ d) sull'esercizio dei diritti di proprieta' o altri diritti su strumenti finanzi
 
 2. In deroga a quanto previsto dall'articolo 95-bis, sono disciplinati dalla legge che regola il contratto:
 
-a) gli accordi di compensazione, di netting e di novazione, fatto salvo quanto previsto agli articoli 65 e 68 del decreto legislativo \[di recepimento della direttiva 2014/59/UE\];
+a) gli accordi di compensazione, di netting e di novazione, fatto salvo quanto previsto agli articoli 65 e 68 del decreto legislativo 16 novembre 2015, n. 180;
 
-b) le cessioni con patto di riacquisto e le transazioni effettuate in un mercato regolamentato, fatto salvo quanto previsto agli articoli 65 e 68 del decreto legislativo \[di recepimento della direttiva 2014/59/UE\], nonche' quanto previsto alla lettera d) del comma 1.
+b) le cessioni con patto di riacquisto e le transazioni effettuate in un mercato regolamentato, fatto salvo quanto previsto agli articoli 65 e 68 del decreto legislativo 16 novembre 2015, n. 180, nonche' quanto previsto alla lettera d) del comma 1.
 
 3. Ferme restando le disposizioni dello Stato d'origine relative alle azioni di annullamento, di nullita' o di inopponibilita' degli atti compiuti in pregiudizio dei creditori, l'adozione di un provvedimento di risanamento o l'apertura di una procedura di liquidazione non pregiudica:
 

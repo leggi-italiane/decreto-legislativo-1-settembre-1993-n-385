@@ -10,7 +10,7 @@
 
 5. Il piano di risanamento di gruppo e' approvato dall'organo amministrativo della capogruppo e sottoposto alla Banca d'Italia, in conformita' dell'articolo 69-septies se il gruppo ha articolazioni in altri Stati dell'Unione europea.
 
-6. La Banca d'Italia, nel rispetto degli articoli 5 e 6 del decreto legislativo \[di recepimento della direttiva 2014/59/UE\] e dell'articolo 7, trasmette il piano di risanamento di gruppo:
+6. La Banca d'Italia, nel rispetto degli articoli 5 e 6 del decreto legislativo 16 novembre 2015, n. 180 e dell'articolo 7, trasmette il piano di risanamento di gruppo:
 
 a) alle autorita' competenti interessate rappresentate nei collegi delle autorita' di vigilanza o con le quali sia stato stipulato un accordo di coordinamento e cooperazione;
 
@@ -21,3 +21,5 @@ c) alle autorita' di risoluzione delle societa' controllate incluse nel piano di
 7. Il piano di risanamento di gruppo e' riesaminato e, se necessario, aggiornato almeno annualmente o con la maggiore frequenza richiesta dalla Banca d'Italia. Si procede comunque al riesame e all'eventuale aggiornamento del piano in caso di significativo mutamento della struttura giuridica o organizzativa del gruppo o della sua situazione patrimoniale o finanziaria.
 
 7-bis. Le societa' indicate all'articolo 69.2 applicano i commi 1, 3, 4 e 5. Resta fermo l'articolo 69-novies, comma 2.
+
+7-ter. Il presente articolo si applica anche ai gruppi bancari cooperativi.

@@ -1,4 +1,4 @@
-## Art. 96-bis.3. · (Obblighi dei sistemi di garanzia).
+## Art. 96-bis.3. · (Obblighi dei sistemi di garanzia)
 
 1. I sistemi di garanzia:
 
@@ -15,3 +15,5 @@ e) redigono il proprio bilancio, soggetto a revisione legale dei conti.
 2. I componenti degli organi dei sistemi di garanzia e a coloro che prestano la loro attivita' per essi sono vincolati al segreto professionale in relazione alle notizie, le informazioni e i dati indicati al comma 1, lettera d).
 
 3. Ai soggetti che svolgono funzioni di amministrazione, direzione e controllo presso i sistemi di garanzia si applica l'articolo 26, ad eccezione del comma 3, lettere c) ed e).
+
+3-bis. Con riguardo agli atti compiuti per effettuare gli interventi di cui all'articolo 96-bis, la responsabilita' dei sistemi di garanzia dei depositanti, dei soggetti che vi svolgono funzioni di amministrazione, direzione e controllo e dei loro dipendenti e' limitata ai soli casi di dolo o colpa grave.

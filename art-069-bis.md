@@ -16,14 +16,14 @@ f) «provvedimenti di risanamento»: i provvedimenti con cui sono disposte:
 
 1) l'amministrazione straordinaria, nonche' le misure adottate nel suo ambito;
 
-2) le misure previste nei Capi II, III e IV del Titolo IV, del decreto legislativo \[di recepimento della direttiva 2014/59/UE\];
+2) le misure previste nei Capi II, III e IV del Titolo IV, del decreto legislativo16 novembre 2015, n. 180;
 
 3) le misure, equivalenti a quelle indicate ai numeri 1) e 2), adottate da autorita' di altri Stati dell'Unione europea;
 
-g) «risoluzione»: la procedura di cui all'articolo 1, comma 1, lettera uu) del decreto legislativo \[di recepimento della direttiva 2014/59/UE\]
+g) «risoluzione»: la procedura di cui all'articolo 1, comma 1, lettera uu) del decreto legislativo 16 novembre 2015, n. 180, o all'articolo 18 del regolamento (UE) n. 806/2014 del Parlamento europeo e del Consiglio;
 
 h) «sistema di tutela istituzionale»: un accordo riconosciuto dalla Banca d'Italia ai sensi dell'articolo 113, paragrafo 7, del regolamento (UE) n. 575/2013;
 
-i) «sostegno finanziario pubblico straordinario»: gli aiuti di Stato e i sostegni finanziari pubblici di cui all'articolo 1, comma 1, lettera mmm), del decreto legislativo \[di recepimento della direttiva 2014/59/UE\];
+i) «sostegno finanziario pubblico straordinario»: gli aiuti di Stato e i sostegni finanziari pubblici di cui all'articolo 1, comma 1, lettera mmm), del decreto legislativo 16 novembre 2015, n. 180 o all'articolo 1, paragrafo 1, punto (29), del regolamento (UE) n. 806/2014 del Parlamento europeo e del Consiglio;
 
 l) «succursale significativa»: una succursale di una banca in uno Stato dell'Unione europea considerata significativa dalla Banca d'Italia.

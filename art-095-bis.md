@@ -6,4 +6,4 @@
 
 2. I provvedimenti di risanamento e di avvio della liquidazione coatta amministrativa di banche italiane si applicano e producono i loro effetti negli altri Stati comunitari e, sulla base di accordi internazionali, anche in altri Stati esteri.
 
-2-bis. Quando e' esercitato un potere di risoluzione o applicata una misura di risoluzione di cui al decreto legislativo \[di recepimento della direttiva 2014/59/UE\], le disposizioni della presente sezione si applicano a tutti i soggetti indicati nell'articolo 2 del decreto stesso.
+2-bis. Quando e' esercitato un potere di risoluzione o applicata una misura di risoluzione di cui al decreto legislativo 16 novembre 2015, n. 180, le disposizioni della presente sezione si applicano a tutti i soggetti indicati nell'articolo 2 del decreto stesso.

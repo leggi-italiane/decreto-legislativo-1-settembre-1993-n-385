@@ -10,7 +10,7 @@ b) vigila sul rispetto di quanto previsto ai sensi della presente sezione; a tal
 
 c) verifica che la tutela offerta dai sistemi di garanzia esteri cui aderiscono le succursali italiane di banche extracomunitarie sia equivalente a quella offerta dai sistemi di garanzia italiani ai sensi di quanto previsto all'articolo 96, comma 3;
 
-d) le procedure di coordinamento con le autorita' degli Stati membri in ordine all'adesione delle succursali di banche comunitarie a un sistema di garanzia italiano e alla loro esclusione dallo stesso;
+d) definisce le procedure di coordinamento con le autorita' degli Stati membri in ordine all'adesione delle succursali di banche comunitarie a un sistema di garanzia italiano e alla loro esclusione dallo stesso;
 
 e) congiuntamente alle autorita' degli Stati membri interessati, approva l'istituzione di sistemi di garanzia transfrontalieri o la fusione fra sistemi di garanzia di Stati membri diversi e partecipa alla vigilanza su di essi;
 
