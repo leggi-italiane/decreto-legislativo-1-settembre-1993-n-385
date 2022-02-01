@@ -32,6 +32,26 @@ h) le potenziali conseguenze sistemiche della violazione;
 
 i) le misure adottate dal responsabile della violazione, successivamente alla violazione stessa, al fine di evitare, in futuro, il suo ripetersi.
 
+1-quater. L'Organismo, entro un mese dalla ricezione della comunicazione di cui all'articolo 128-novies.1, comma 1, comunica l'intenzione dell'agente in attivita' finanziaria o del mediatore creditizio di svolgere in un altro Stato membro dell'Unione europea le attivita' relative ai contratti di credito disciplinati dal capo I-bis del titolo VI all'autorita' competente dell'altro Stato membro; la comunicazione all'autorita' competente comprende l'indicazione delle banche o degli intermediari finanziari previsti dal titolo V su mandato dei quali l'agente in attivita' finanziaria svolge la propria attivita'. L'Organismo definisce le modalita' della comunicazione di cui all'articolo 128-novies.1, comma 1, e della successiva comunicazione all'autorita' competente dell'altro Stato membro.
+
+1-quinquies. Con riguardo alle attivita' diverse da quelle alle quali si applicano le disposizioni sull'operativita' transfrontaliera di cui all'articolo 128-novies.1, l'Organismo informa i soggetti di cui all'articolo 128-novies.1, comma 2, delle condizioni previste per il loro svolgimento in Italia. L'informazione e' fornita prima dell'avvio dell'operativita' della succursale o comunque entro due mesi dalla comunicazione di cui all'articolo 128-novies.1, comma 2.
+
+1-sexies. L'Organismo verifica il rispetto delle disposizioni applicabili ai soggetti di cui all'articolo 128-novies.1, comma 2. A questo fine puo':
+
+a) chiedere loro di fornire informazioni e di trasmettere atti e documenti secondo le modalita' e i termini stabiliti dall'Organismo stesso, nonche' procedere ad audizione personale;
+
+b) effettuare ispezioni presso le succursali dopo averne informato l'autorita' competente dello Stato membro di origine;
+
+c) ordinare ai soggetti che operano attraverso una succursale di porre termine alla violazione delle disposizioni previste dagli articoli 120-septies, 120-octies, 120-novies, 120-decies, 120-undecies, comma 2, 120-terdecies e 120-noviesdecies, comma 2, del presente testo unico e dell'articolo 13, comma 1-bis, lettera b), numero 1), del decreto legislativo 13 agosto 2010, n. 141; se il destinatario dell'ordine non pone termine alla violazione, l'Organismo puo' adottare le ulteriori misure necessarie, compreso il divieto di intraprendere nuove operazioni, dopo averne informato l'autorita' competente dello Stato membro di origine; della misura e' data tempestiva comunicazione alla Commissione europea;
+
+d) chiedere ai medesimi soggetti di apportare alla struttura organizzativa della succursale le modifiche necessarie per assicurare il rispetto delle disposizioni di cui alla lettera c) o per consentire all'autorita' competente dello Stato membro di origine di assicurare il rispetto delle disposizioni sulla remunerazione del personale;
+
+e) informare l'autorita' competente dello Stato membro di origine della violazione delle disposizioni previste ai sensi del capo I-bis del titolo VI diverse da quelle indicate alla lettera c), commesse da soggetti che operano attraverso una succursale; se l'autorita' competente dello Stato membro di origine non adotta misure adeguate entro un mese dalla comunicazione o il soggetto comunque persiste nell'agire in modo tale da mettere a repentaglio gli interessi dei consumatori o l'ordinato funzionamento dei mercati, l'Organismo puo' vietare di intraprendere nuove operazioni, dopo averne informato l'autorita' competente dello Stato membro di origine; della misura e' data tempestiva comunicazione alla Commissione europea e all'ABE; l'Organismo puo' chiedere alla Banca d'Italia di ricorrere all'ABE ai sensi dell'articolo 6, comma 4;
+
+f) procedere ai sensi di quanto previsto dalla lettera e), quando un soggetto che opera in regime di libera prestazione dei servizi ha commesso una violazione delle disposizioni previste ai sensi del capo I-bis del titolo VI del presente testo unico e dell'articolo 13, comma 1-bis, lettera b), numero 1), del decreto legislativo 13 agosto 2010, n. 141.
+
+1-septies. Con decreto del Ministro dell'economia e delle finanze sono stabilite, sentita la Banca d'Italia, le forme e le modalita' con le quali l'Organismo esercita i poteri previsti dal comma 1-sexies
+
 2. COMMA ABROGATO DAL D.LGS. 13 AGOSTO 2010, N. 141, COME MODIFICATO DAL D.LGS. 19 SETTEMBRE 2012, N. 169.
 
 3. E' disposta altresi' la cancellazione dagli elenchi di cui agli articoli 128-quater, comma 2, e 128-sexies, comma 2, nei seguenti casi:
@@ -48,4 +68,4 @@ c) cessazione dell'attivita'.
 
 5. In caso di necessita' e urgenza, puo' essere disposta in via cautelare la sospensione dagli elenchi previsti dagli articoli 128-quater e 128-sexies per un periodo massimo di otto mesi, qualora sussistano precisi elementi che facciano presumere gravi violazioni di norme legislative o amministrative che regolano l'attivita' di agenzia in attivita' finanziaria o di mediazione creditizia.
 
-6. l'Organismo annota negli elenchi i provvedimenti adottati ai sensi del comma 1, lettere b) e c) , e del comma 3.
+6. l'Organismo annota negli elenchi i provvedimenti adottati ai sensi del comma 1, lettere b) e c), e del comma 3.

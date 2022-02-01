@@ -327,6 +327,7 @@
 - [Art. 128-septies. · Requisiti per l'iscrizione nell'elenco dei mediatori creditizi](art-128-septies.md)
 - [Art. 128-octies. · Incompatibilita'](art-128-octies.md)
 - [Art. 128-novies. · Dipendenti e collaboratori](art-128-novies.md)
+- [Art. 128-novies.1. · (Operativita' transfrontaliera).](art-128-novies.1.md)
 - [Art. 128-decies. · (Disposizioni di trasparenza e connessi poteri di controllo).](art-128-decies.md)
 - [Art. 128-undecies. · Organismo](art-128-undecies.md)
 - [Art. 128-duodecies. · Disposizioni procedurali](art-128-duodecies.md)
