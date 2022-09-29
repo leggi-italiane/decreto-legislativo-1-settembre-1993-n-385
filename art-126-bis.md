@@ -4,7 +4,7 @@
 
 2. Ai fini del presente capo, per servizi di pagamento si intende anche l'emissione di moneta elettronica. Allo Stato italiano, agli altri Stati comunitari, alle pubbliche amministrazioni statali, regionali e locali, che, agendo in veste di pubblica autorita', emettono moneta elettronica, si applica soltanto l'articolo 126-novies.
 
-3. In deroga all'articolo 127, comma 1, le parti possono accordarsi nel senso che le previsioni del presente capo non si applicano, interamente o parzialmente, se l'utilizzatore di servizi di pagamento non e' un consumatore, ne' una micro-impresa. Resta fermo in ogni caso quanto stabilito dal Regolamento (UE) 2015/751.
+3. In deroga all'articolo 127, comma 1, le parti possono accordarsi nel senso che le previsioni del presente capo non si applicano, interamente o parzialmente, se l'utilizzatore di servizi di pagamento non e' un consumatore, ne' una micro-impresa. Resta fermo in ogni caso quanto stabilito dal regolamento (UE) 2015/751 e dal regolamento (UE) 2021/1230.
 
 4. Spetta al prestatore dei servizi di pagamento l'onere della prova di aver correttamente adempiuto agli obblighi previsti dal presente capo.
 
