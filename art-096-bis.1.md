@@ -1,6 +1,6 @@
-## Art. 96-bis.1. · (Depositi ammissibili al rimborso e ammontare massimo rimborsabile).
+## Art. 96-bis.1. · (Depositi ammissibili al rimborso e ammontare massimo rimborsabile)
 
-1. Sono ammissibili al rimborso i crediti che possono essere fatti valere nei confronti della banca in liquidazione coatta amministrativa, secondo quanto previsto dalla Sezione III, relativi ai fondi acquisiti dalla banca con obbligo di restituzione, sotto forma di depositi o sotto altra forma, nonche' agli assegni circolari e agli altri titoli di credito ad essi assimilabili.
+1. Sono ammissibili al rimborso i crediti che possono essere fatti valere nei confronti della banca in liquidazione coatta amministrativa o verso la quale e' stato adottato il provvedimento di cui all'articolo 96-bis.2, comma 01, secondo quanto previsto dalla Sezione III, relativi ai fondi acquisiti dalla banca con obbligo di restituzione, sotto forma di depositi o sotto altra forma, nonche' agli assegni circolari e agli altri titoli di credito ad essi assimilabili.
 
 2. In deroga al comma 1, non sono ammissibili al rimborso:
 
@@ -30,4 +30,4 @@ a) i depositi presso un conto di cui due o piu' soggetti sono titolari come part
 
 b) se piu' soggetti hanno pieno diritto sulle somme depositate su un conto, la quota spettante a ciascuno di essi e' considerata nel calcolo;
 
-c) si tiene conto della compensazione di eventuali debiti del depositante nei confronti della banca, se esigibili alla data in cui si producono gli effetti del provvedimento di liquidazione coatta amministrativa ai sensi dell'articolo 83, comma 1, nella misura in cui la compensazione e' possibile a norma delle disposizioni di legge o di previsioni contrattuali applicabili.
+c) si tiene conto della compensazione dell'ammontare complessivo del deposito con eventuali debiti del depositante nei confronti della banca, se esigibili alla data in cui si producono gli effetti del provvedimento di cui all'articolo 96-bis.2, comma 01, o di quello di liquidazione coatta amministrativa ai sensi dell'articolo 83, comma 1, nella misura in cui la compensazione e' possibile a norma delle disposizioni di legge o di previsioni contrattuali applicabili.
