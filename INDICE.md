@@ -280,7 +280,7 @@
 - [Art. 125-ter. · Recesso del consumatore](art-125-ter.md)
 - [Art. 125-quater. · Contratti a tempo indeterminato](art-125-quater.md)
 - [Art. 125-quinquies. · Inadempimento del fornitore](art-125-quinquies.md)
-- [Art. 125-sexies. · (Rimborso anticipato).](art-125-sexies.md)
+- [Art. 125-sexies. · (Rimborso anticipato)](art-125-sexies.md)
 - [Art. 125-septies. · Cessione dei crediti](art-125-septies.md)
 - [Art. 125-octies. · Sconfinamento](art-125-octies.md)
 - [Art. 125-novies. · Intermediari del credito](art-125-novies.md)

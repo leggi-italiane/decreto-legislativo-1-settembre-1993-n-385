@@ -14,7 +14,7 @@ a) effettuano, nei limiti e secondo le modalita' indicati negli articoli 96-bis.
 
 b) contribuiscono al finanziamento della risoluzione delle banche italiane e delle succursali italiane di banche extracomunitarie secondo le modalita' e nei limiti previsti dal decreto legislativo 16 novembre 2015, n. 180;
 
-c) se previsto dallo statuto, possono intervenire in operazioni di cessione di attivita', passivita', aziende, rami d'azienda, beni e rapporti giuridici individuabili in blocco di cui all'articolo 90, comma 2, se, secondo quanto ragionevolmente prevedibile in base alle informazioni disponibili al momento dell'intervento, il costo di quest'ultimo non supera gli oneri che il sistema dovrebbe sostenere per il rimborso dei depositi al netto di quanto esso recupererebbe dalla banca in liquidazione per il credito di cui all'articolo 91, comma 1-bis, lettera b), n. 2) ;
+c) se previsto dallo statuto, possono intervenire in operazioni di cessione di attivita', passivita', aziende, rami d'azienda, beni e rapporti giuridici individuabili in blocco di cui all'articolo 90, comma 2, se, secondo quanto ragionevolmente prevedibile in base alle informazioni disponibili al momento dell'intervento, il costo di quest'ultimo non supera gli oneri che il sistema dovrebbe sostenere per il rimborso dei depositi al netto di quanto esso recupererebbe dalla banca in liquidazione per il credito di cui all'articolo 91, comma 1-bis, lettera b), numero 2) ;
 
 d) se previsto dallo statuto, possono effettuare interventi nei confronti di banche italiane e succursali italiane di banche extracomunitarie per prevenire o superare lo stato di dissesto o di rischio di dissesto di cui all'articolo 17, comma 1, lettera a), del decreto legislativo 16 novembre 2015, n. 180.
 

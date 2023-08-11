@@ -1,4 +1,4 @@
-## Art. 125-sexies. · (Rimborso anticipato).
+## Art. 125-sexies. · (Rimborso anticipato)
 
 1. Il consumatore puo' rimborsare anticipatamente in qualsiasi momento, in tutto o in parte, l'importo dovuto al finanziatore e, in tal caso, ha diritto alla riduzione, in misura proporzionale alla vita residua del contratto, degli interessi e di tutti i costi compresi nel costo totale del credito, escluse le imposte.
 
@@ -18,4 +18,4 @@ b) se il rimborso anticipato riguarda un contratto di apertura di credito;
 
 c) se il rimborso anticipato ha luogo in un periodo in cui non si applica un tasso di interesse espresso da una percentuale specifica fissa predeterminata nel contratto;
 
-d) se l'importo rimborsato anticipatamente corrisponde all'intero debito residuo ed e' pari o inferiore a 10.000 euro
+d) se l'importo rimborsato anticipatamente corrisponde all'intero debito residuo ed e' pari o inferiore a 10.000 euro.
