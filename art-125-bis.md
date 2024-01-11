@@ -2,7 +2,7 @@
 
 1. I contratti di credito sono redatti su supporto cartaceo o su altro supporto durevole che soddisfi i requisiti della forma scritta nei casi previsti dalla legge e contengono in modo chiaro e conciso le informazioni e le condizioni stabilite dalla Banca d'Italia, in conformita' alle deliberazioni del CICR. Una copia del contratto e' consegnata ai clienti.
 
-2. Ai contratti di credito si applicano l'articolo 117, commi 2, 3 e 6, nonche' gli articoli 118, 119, comma 4, e 120, comma 2.
+2. Ai contratti di credito si applicano l'articolo 117, commi 2, 3 e 6, nonche' gli articoli 118, 118-bis, 119, comma 4, e 120, comma 2.
 
 3. In caso di offerta contestuale di piu' contratti da concludere per iscritto, diversi da quelli collegati ai sensi dell'articolo 121, comma 1, lettera d), il consenso del consumatore va acquisito distintamente per ciascun contratto attraverso documenti separati.
 

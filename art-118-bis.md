@@ -1,0 +1,11 @@
+## Art. 118-bis. · (Variazione sostanziale o cessazione di un indice di riferimento).
+
+1. Le banche e gli intermediari finanziari pubblicano, anche per estratto, e mantengono costantemente aggiornati sul proprio sito internet i piani previsti dall'articolo 28, paragrafo 2, del regolamento (UE) 2016/1011. Gli aggiornamenti dei piani sono portati a conoscenza della clientela almeno una volta all'anno o alla prima occasione utile, secondo le modalita' previste dall'articolo 119.
+
+2. Le clausole contrattuali aventi a oggetto i tassi di interesse consentono di individuare, anche per rinvio ai piani di cui al comma 1, le modifiche all'indice di riferimento o l'indice sostitutivo per le ipotesi di variazione sostanziale o di cessazione dell'indice di riferimento applicato al contratto.
+
+3. Al verificarsi di una variazione sostanziale o della cessazione dell'indice di riferimento, sono comunicati al cliente entro trenta giorni, in forma scritta o mediante altro supporto durevole preventivamente accettato dal cliente, le modifiche o l'indice sostitutivo individuati in conformita' al comma 2. La modifica si intende approvata ove il cliente non receda, senza spese, dal contratto entro due mesi dalla ricezione della comunicazione. In caso di recesso il cliente ha diritto, in sede di liquidazione del rapporto, all'applicazione delle condizioni precedentemente praticate, anche con riferimento al tasso di interesse e tenendo conto, ove necessario, dell'ultimo valore disponibile dell'indice di riferimento.
+
+4. Le modifiche o la sostituzione dell'indice di riferimento per le quali non siano state osservate le prescrizioni del presente articolo sono inefficaci. In caso di inefficacia, si applica l'indice sostitutivo definito ai sensi del regolamento (UE) 2016/1011. Ove non sia definito tale indice, si applica il tasso previsto dall'articolo 117, comma 7, lettera a), o, per i contratti di credito di cui al Capo II, dall'articolo 125-bis, comma 7, lettera a).
+
+5. I commi 2, 3 e 4 si applicano ai contratti aventi a oggetto operazioni e servizi disciplinati ai sensi del presente Titolo, anche ove diversi da quelli di cui all'articolo 3, paragrafo 1, numero 18), del regolamento (UE) 2016/1011. Non si applica l'articolo 118.
