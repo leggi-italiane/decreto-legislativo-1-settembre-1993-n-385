@@ -1,6 +1,6 @@
 ## Art. 144-ter. · (Altre sanzioni amministrative agli esponenti o al personale)
 
-1. Fermo restando quanto previsto per le societa' e gli enti nei confronti dei quali sono accertate le violazioni, per l'inosservanza delle norme richiamate dall'articolo 144, comma 1, lettera a), e comma 1-bis, si applica la sanzione amministrativa pecuniaria da euro 5.000 fino a 5 milioni di euro nei confronti dei soggetti che svolgono funzioni di amministrazione, di direzione o di controllo, nonche' del personale, quando l'inosservanza e' conseguenza della violazione di doveri propri o dell'organo di appartenenza e ricorrono una o piu' delle seguenti condizioni:
+1. Fermo restando quanto previsto per le societa' e gli enti nei confronti dei quali sono accertate le violazioni, per l'inosservanza delle norme richiamate dall'articolo 144, comma 1, lettere a) ed e-ter) , e comma 1-bis, si applica la sanzione amministrativa pecuniaria da euro 5.000 fino a 5 milioni di euro nei confronti dei soggetti che svolgono funzioni di amministrazione, di direzione o di controllo, nonche' del personale, quando l'inosservanza e' conseguenza della violazione di doveri propri o dell'organo di appartenenza e ricorrono una o piu' delle seguenti condizioni:
 
 a) la condotta ha inciso in modo rilevante sulla complessiva organizzazione o sui profili di rischio aziendali;
 

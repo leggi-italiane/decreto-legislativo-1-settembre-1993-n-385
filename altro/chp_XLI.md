@@ -1,1 +1,1 @@
-## Sezione I · Trasparenza e comparabilita' delle spese
+## Capo II-ter · DISPOSIZIONI PARTICOLARI RELATIVE AI CONTI DI PAGAMENTO
