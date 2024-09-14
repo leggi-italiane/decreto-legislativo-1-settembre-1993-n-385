@@ -11,3 +11,5 @@
 a) prestare servizi di pagamento e le relative attivita' accessorie ai sensi dell'articolo 114-octies senza necessita' di apposita autorizzazione ai sensi dell'articolo 114-novies;
 
 b) prestare servizi operativi e accessori strettamente connessi all'emissione di moneta elettronica.
+
+b-bis) emettere token collegati ad attivita' ai sensi dell'articolo 21 del regolamento (UE) 2023/1114 del Parlamento europeo e del Consiglio, del 31 maggio 2023, e prestare servizi per le cripto-attivita' diversi da quelli di cui all'articolo 60, paragrafo 4, del medesimo regolamento, nonche' le attivita' connesse e strumentali, secondo quanto previsto dal decreto legislativo di attuazione del regolamento (UE) 2023/1114, salvo che svolgano altre attivita' imprenditoriali ai sensi dell'articolo 114-quinquies, comma 4.

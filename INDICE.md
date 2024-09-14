@@ -244,7 +244,7 @@
 - [TITOLO V-ter · ISTITUTI DI PAGAMENTO](altro/chp_XXXVI.md)
 - [Art. 114-sexies. · (Servizi di pagamento)](art-114-sexies.md)
 - [Art. 114-septies. · (Albo degli istituti di pagamento)](art-114-septies.md)
-- [Art. 114-octies. · (Attivita' accessorie esercitabili)](art-114-octies.md)
+- [Art. 114-octies.](art-114-octies.md)
 - [Art. 114-novies. · (Autorizzazione)](art-114-novies.md)
 - [Art. 114-decies. · (Operativita' transfrontaliera)](art-114-decies.md)
 - [Art. 114-undecies. · Rinvio](art-114-undecies.md)

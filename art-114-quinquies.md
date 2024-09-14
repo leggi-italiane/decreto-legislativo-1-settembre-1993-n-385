@@ -26,7 +26,7 @@ f) non sussistano, tra gli istituti di moneta elettronica o i soggetti del grupp
 
 a) ricorrano le condizioni indicate al comma 1, ad eccezione del possesso dei requisiti di professionalita' degli esponenti aziendali;
 
-b) per l'attivita' di emissione di moneta elettronica, la prestazione dei servizi di pagamento e per le relative attivita' accessorie e strumentali sia costituito un unico patrimonio destinato con le modalita' e agli effetti stabiliti dagli articoli 114-quinquies.1, comma 5, e 114-terdecies;
+b) per l'attivita' di emissione di moneta elettronica, la prestazione dei servizi di pagamento e per le relative attivita' accessorie e strumentali , nonche' per l'attivita' di emissione di token di moneta elettronica e per la prestazione di servizi per le cripto-attivita' di cui all'articolo 60, paragrafo 4, del regolamento (UE) 2023/1114 del Parlamento europeo e del Consiglio, del 31 maggio 2023, sia costituito un unico patrimonio destinato con le modalita' e agli effetti stabiliti dagli articoli 114-quinquies.1, comma 5, e 114-terdecies;
 
 c) siano individuati uno o piu' soggetti responsabili del patrimonio di cui alla lettera b); ad essi si applica l'articolo 26, comma 3, lettere a) e b).
 
@@ -38,8 +38,10 @@ a) in un altro Stato comunitario, anche senza stabilirvi succursali, nel rispett
 
 b) in uno Stato terzo, anche senza stabilirvi succursali, previa autorizzazione della Banca d'Italia.
 
-7. Gli istituti di moneta elettronica con sede legale in un altro Stato comunitario ... possono operare nel territorio della Repubblica anche senza stabilirvi succursali dopo che la Banca d'Italia sia stata informata dall'autorita' competente dello Stato di origine.
+7. Gli istituti di moneta elettronica con sede legale in un altro Stato comunitario possono operare nel territorio della Repubblica anche senza stabilirvi succursali dopo che la Banca d'Italia sia stata informata dall'autorita' competente dello Stato di origine.
 
-8. Gli istituti di moneta elettronica con sede legale in uno Stato terzo possono operare nel territorio della Repubblica a condizione che stabiliscano una succursale in Italia autorizzata dalla Banca d'Italia ai sensi del presente articolo in presenza di condizioni corrispondenti a quelle del comma 1, lettere c), d), e) ed f). L'autorizzazione e' rilasciata, sentito il Ministero degli affari esteri, tenendo anche conto della condizione di reciprocita'.
+8. Gli istituti di moneta elettronica con sede legale in uno Stato terzo possono operare nel territorio della Repubblica a condizione che stabiliscano una succursale in Italia autorizzata dalla Banca d'Italia ai sensi del presente articolo in presenza di condizioni corrispondenti a quelle del comma 1, lettere c), d), e) ed f).
+
+L'autorizzazione e' rilasciata, sentito il Ministero degli affari esteri, tenendo anche conto della condizione di reciprocita'.
 
 9. La Banca d'Italia detta disposizioni attuative del presente articolo.
