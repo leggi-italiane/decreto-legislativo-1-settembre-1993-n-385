@@ -1,1 +1,1 @@
-## Sezione II · Trasferimento dei servizi di pagamento connessi al conto di pagamento
+## Capo II-ter · DISPOSIZIONI PARTICOLARI RELATIVE AI CONTI DI PAGAMENTO

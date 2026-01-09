@@ -8,4 +8,4 @@
 
 4. Le sanzioni interdittive indicate nell'articolo 9, comma 2, lettere a) e b), del decreto legislativo 8 giugno 2001, n. 231, non possono essere applicate in via cautelare alle banche. Alle medesime non si applica, altresi', l'articolo 15 del decreto legislativo 8 giugno 2001, n. 231.
 
-5. Il presente articolo si applica, in quanto compatibile, alle succursali italiane di banche comunitarie o extracomunitarie.
+5. Il presente articolo si applica, in quanto compatibile, alle succursali italiane di banche comunitarie o di Stato terzo.

@@ -2,21 +2,21 @@
 
 1. I sistemi di garanzia tutelano i depositanti:
 
-a) delle banche italiane aderenti, incluse le loro succursali comunitarie e, se previsto dallo statuto, le loro succursali extracomunitarie;
+a) delle banche italiane aderenti, incluse le loro succursali comunitarie e, se previsto dallo statuto, le loro succursali di Stato terzo;
 
-b) delle succursali italiane delle banche extracomunitarie aderenti;
+b) delle succursali italiane delle banche di Stato terzo aderenti;
 
 c) delle succursali italiane delle banche comunitarie aderenti.
 
 1-bis. I sistemi di garanzia:
 
-a) effettuano, nei limiti e secondo le modalita' indicati negli articoli 96-bis.1 e 96-bis.2, rimborsi in caso di provvedimento adottato ai sensi dell'articolo 96-bis.2, comma 01, o nei casi di liquidazione coatta amministrativa delle banche italiane e delle succursali italiane di banche extracomunitarie; per le succursali di banche comunitarie operanti in Italia che abbiano aderito in via integrativa a un sistema di garanzia italiano, i rimborsi hanno luogo se e' intervenuto il sistema di garanzia dello Stato di appartenenza;
+a) effettuano, nei limiti e secondo le modalita' indicati negli articoli 96-bis.1 e 96-bis.2, rimborsi in caso di provvedimento adottato ai sensi dell'articolo 96-bis.2, comma 01, o nei casi di liquidazione coatta amministrativa delle banche italiane e delle succursali italiane di banche di Stato terzo; per le succursali di banche comunitarie operanti in Italia che abbiano aderito in via integrativa a un sistema di garanzia italiano, i rimborsi hanno luogo se e' intervenuto il sistema di garanzia dello Stato di appartenenza;
 
-b) contribuiscono al finanziamento della risoluzione delle banche italiane e delle succursali italiane di banche extracomunitarie secondo le modalita' e nei limiti previsti dal decreto legislativo 16 novembre 2015, n. 180;
+b) contribuiscono al finanziamento della risoluzione delle banche italiane e delle succursali italiane di banche di Stato terzo secondo le modalita' e nei limiti previsti dal decreto legislativo 16 novembre 2015, n. 180;
 
 c) se previsto dallo statuto, possono intervenire in operazioni di cessione di attivita', passivita', aziende, rami d'azienda, beni e rapporti giuridici individuabili in blocco di cui all'articolo 90, comma 2, se, secondo quanto ragionevolmente prevedibile in base alle informazioni disponibili al momento dell'intervento, il costo di quest'ultimo non supera gli oneri che il sistema dovrebbe sostenere per il rimborso dei depositi al netto di quanto esso recupererebbe dalla banca in liquidazione per il credito di cui all'articolo 91, comma 1-bis, lettera b), numero 2) ;
 
-d) se previsto dallo statuto, possono effettuare interventi nei confronti di banche italiane e succursali italiane di banche extracomunitarie per prevenire o superare lo stato di dissesto o di rischio di dissesto di cui all'articolo 17, comma 1, lettera a), del decreto legislativo 16 novembre 2015, n. 180.
+d) se previsto dallo statuto, possono effettuare interventi nei confronti di banche italiane e succursali italiane di banche di Stato terzo per prevenire o superare lo stato di dissesto o di rischio di dissesto di cui all'articolo 17, comma 1, lettera a), del decreto legislativo 16 novembre 2015, n. 180.
 
 1-ter. Lo statuto del sistema di garanzia definisce modalita' e condizioni degli interventi di cui al comma 1-bis, lettera d), con particolare riguardo a:
 

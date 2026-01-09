@@ -1,1 +1,1 @@
-## Sezione III · Liquidazione coatta amministrativa
+## Sezione I · Amministrazione straordinaria

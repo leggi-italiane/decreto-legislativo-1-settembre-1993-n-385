@@ -1,1 +1,1 @@
-## Sezione III · Impresa madre intermedia
+## Sezione I · Gruppo bancario

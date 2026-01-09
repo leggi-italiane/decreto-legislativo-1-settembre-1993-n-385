@@ -10,6 +10,4 @@ Acquisito il parere delle competenti commissioni permanenti della Camera dei dep
 
 Vista la deliberazione del Consiglio dei Ministri, adottata nella riunione del 27 agosto 1993;
 
-Sulla proposta del Ministro dell'economia e delle finanze, di concerto con i Ministri di grazia e giustizia, delle finanze, dell'industria, del commercio e dell'artigianato, per il coordinamento delle politiche agricole, alimentari e forestali e per il coordinamento delle politiche comunitarie e gli affari regionali;
-
-EMANA il seguente decreto legislativo:
+Sulla proposta del Ministro dell'economia e delle finanze, di concerto con i Ministri di grazia e giustizia, delle finanze, dell'industria, del commercio e dell'artigianato, per il coordinamento delle politiche agricole, alimentari e forestali e per il coordinamento delle politiche comunitarie e gli affari regionali; EMANA il seguente decreto legislativo:

@@ -20,7 +20,7 @@ f) non sussistano, tra gli istituti di pagamento o i soggetti del gruppo di appa
 
 2. La Banca d'Italia nega l'autorizzazione quando dalla verifica delle condizioni indicate nel comma 1 non risulti garantita la sana e prudente gestione ovvero il regolare funzionamento del sistema dei pagamenti.
 
-3. La Banca d'Italia disciplina la procedura di autorizzazione i criteri di valutazione delle condizioni del comma 1,, i casi di revoca e le ipotesi di decadenza quando l'istituto autorizzato non abbia iniziato l'esercizio dell'attivita'.
+3. La Banca d'Italia disciplina la procedura di autorizzazione i criteri di valutazione delle condizioni del comma 1, i casi di revoca e le ipotesi di decadenza quando l'istituto autorizzato non abbia iniziato l'esercizio dell'attivita'.
 
 4. La Banca d'Italia, autorizza alla prestazione di servizi di pagamento soggetti che esercitino altre attivita' imprenditoriali quando:
 
@@ -28,7 +28,7 @@ a) ricorrano le condizioni indicate al comma 1, ad eccezione del possesso dei re
 
 b) per la prestazione dei servizi di pagamento e per le relative attivita' accessorie e strumentali sia costituito un patrimonio destinato con le modalita' e agli effetti stabiliti dall'articolo 114-terdecies;
 
-c) siano individuati uno o piu' soggetti responsabili del patrimonio di cui alla lettera b); ad essi si applica l'articolo 26, limitatamente ai requisiti di onorabilita' e professionalita'.
+c) siano individuati uno o piu' soggetti responsabili del patrimonio di cui alla lettera b); ad essi si applica l'articolo 114-undecies, comma 1-bis, limitatamente ai requisiti di onorabilita' e professionalita' e ai criteri di correttezza e indipendenza di giudizio.
 
 5. Se lo svolgimento delle altre attivita' imprenditoriali rischia di danneggiare la solidita' finanziaria dell'istituto di pagamento o l'esercizio effettivo della vigilanza, la Banca d'Italia puo' imporre la costituzione di una societa' che svolga esclusivamente l'attivita' di prestazione dei servizi di pagamento.
 

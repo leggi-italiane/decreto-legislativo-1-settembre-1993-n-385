@@ -6,7 +6,7 @@ a) della capogruppo italiana di un gruppo bancario operante in altro Stato dell'
 
 b) di una banca italiana soggetta a vigilanza consolidata dell'autorita' competente di un altro Stato dell'Unione europea;
 
-b-bis) di una delle societa' indicate all'articolo 69.2.
+b-bis) di una delle societa' italiane indicate agli articoli 69.1 e 69.2.
 
 2. La Banca d'Italia, se consultata sull'adozione di una misura di intervento precoce o dell'amministrazione straordinaria da parte dell'autorita' competente per la vigilanza di una banca dell'Unione europea appartenente a un gruppo bancario, comunica le proprie valutazioni entro tre giorni dalla richiesta di consultazione.
 

@@ -26,9 +26,9 @@ f) non sussistano, tra gli istituti di moneta elettronica o i soggetti del grupp
 
 a) ricorrano le condizioni indicate al comma 1, ad eccezione del possesso dei requisiti di professionalita' degli esponenti aziendali;
 
-b) per l'attivita' di emissione di moneta elettronica, la prestazione dei servizi di pagamento e per le relative attivita' accessorie e strumentali , nonche' per l'attivita' di emissione di token di moneta elettronica e per la prestazione di servizi per le cripto-attivita' di cui all'articolo 60, paragrafo 4, del regolamento (UE) 2023/1114 del Parlamento europeo e del Consiglio, del 31 maggio 2023, sia costituito un unico patrimonio destinato con le modalita' e agli effetti stabiliti dagli articoli 114-quinquies.1, comma 5, e 114-terdecies;
+b) per l'attivita' di emissione di moneta elettronica, la prestazione dei servizi di pagamento e per le relative attivita' accessorie e strumentali, nonche' per l'attivita' di emissione di token di moneta elettronica e per la prestazione di servizi per le cripto-attivita' di cui all'articolo 60, paragrafo 4, del regolamento (UE) 2023/1114 del Parlamento europeo e del Consiglio, del 31 maggio 2023, sia costituito un unico patrimonio destinato con le modalita' e agli effetti stabiliti dagli articoli 114-quinquies.1, comma 5, e 114-terdecies;
 
-c) siano individuati uno o piu' soggetti responsabili del patrimonio di cui alla lettera b); ad essi si applica l'articolo 26, comma 3, lettere a) e b).
+c) siano individuati uno o piu' soggetti responsabili del patrimonio di cui alla lettera b); ad essi si applica l'articolo 114-quinquies.3, comma 1-bis, limitatamente ai requisiti di onorabilita' e professionalita' e ai criteri di correttezza e indipendenza di giudizio.
 
 5. Se lo svolgimento delle attivita' imprenditoriali di cui al comma 4 rischia di danneggiare la solidita' finanziaria dell'istituto di moneta elettronica o l'esercizio effettivo della vigilanza, la Banca d'Italia puo' imporre la costituzione di una societa' che svolga esclusivamente l'attivita' di emissione di moneta elettronica.
 

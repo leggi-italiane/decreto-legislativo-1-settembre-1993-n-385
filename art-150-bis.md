@@ -10,7 +10,7 @@
 
 4. Lo statuto delle banche di credito cooperativo contiene le clausole previste dall'articolo 2514, primo comma, del codice civile.
 
-5. Nei casi di fusione e trasformazione previsti dall'articolo 36, nonche' di cessione di rapporti giuridici in blocco e scissione da cui risulti una banca costituita in forma di societa' per azioni, restano fermi gli effetti di devoluzione del patrimonio stabiliti dall'articolo 17 della legge 23 dicembre 2000, n. 388.
+5. Nei casi di fusione e trasformazione ..., nonche' di cessione di rapporti giuridici in blocco e scissione da cui risulti una banca costituita in forma di societa' per azioni, restano fermi gli effetti di devoluzione del patrimonio stabiliti dall'articolo 17 della legge 23 dicembre 2000, n. 388.
 
 6. L'atto costitutivo delle banche popolari e delle banche di credito cooperativo puo' prevedere, determinandone i criteri, la ripartizione di ristorni ai soci secondo quanto previsto dall'articolo 2545-sexies del codice civile.
 

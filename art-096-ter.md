@@ -1,6 +1,6 @@
 ## Art. 96-ter.
 
-(Poteri della Banca d'Italia).
+(Poteri della Banca d'Italia)
 
 1. La Banca d'Italia, avendo riguardo alla tutela dei depositanti e alla capacita' dei sistemi di garanzia di effettuare i rimborsi dei depositi protetti:
 
@@ -8,7 +8,7 @@ a) riconosce i sistemi di garanzia, approvandone gli statuti, a condizione che i
 
 b) vigila sul rispetto di quanto previsto ai sensi della presente sezione; a tal fine si applicano, in quanto compatibili, gli articoli 51, comma 1, 52 e 53-bis, comma 1, lettere a), b) e c), nonche', al fine di verificare l'esattezza dei dati e delle informazioni forniti alla Banca d'Italia, l'articolo 54, comma 1;
 
-c) verifica che la tutela offerta dai sistemi di garanzia esteri cui aderiscono le succursali italiane di banche extracomunitarie sia equivalente a quella offerta dai sistemi di garanzia italiani ai sensi di quanto previsto all'articolo 96, comma 3;
+c) verifica che la tutela offerta dai sistemi di garanzia esteri cui aderiscono le succursali italiane di banche di Stato terzo sia equivalente a quella offerta dai sistemi di garanzia italiani ai sensi di quanto previsto all'articolo 96, comma 3;
 
 d) definisce le procedure di coordinamento con le autorita' degli Stati membri in ordine all'adesione delle succursali di banche comunitarie a un sistema di garanzia italiano e alla loro esclusione dallo stesso;
 

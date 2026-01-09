@@ -2,7 +2,7 @@
 
 1. La capogruppo italiana di un gruppo bancario si dota di un piano di risanamento di gruppo che individua misure coordinate e coerenti da attuare per se', per ogni societa' del gruppo e, se di interesse non trascurabile per il risanamento del gruppo, per le societa' italiane ed estere incluse nella vigilanza consolidata indicate nell'articolo 69-ter, comma 1, lettera c).
 
-2. Non e' tenuta a dotarsi di un piano di risanamento di gruppo la capogruppo di un gruppo bancario soggetto a vigilanza consolidata in un altro Stato dell'Unione europea, salvo che cio' non sia a essa specificamente richiesto in conformita' dell'articolo 69-septies.
+2. Non e' tenuta a dotarsi di un piano di risanamento di gruppo la capogruppo italiana di un gruppo bancario soggetto a vigilanza consolidata in un altro Stato dell'Unione europea, salvo che cio' non sia a essa specificamente richiesto in conformita' dell'articolo 69-septies.
 
 3. Il piano di risanamento di gruppo e' finalizzato a ripristinare l'equilibrio patrimoniale e finanziario del gruppo bancario nel suo complesso e delle singole banche che ne facciano parte.
 

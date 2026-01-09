@@ -6,11 +6,11 @@ a) una societa' capogruppo costituita in forma di societa' per azioni e autorizz
 
 b) le banche di credito cooperativo che aderiscono al contratto e hanno adottato le connesse clausole statutarie;
 
-c) le societa' bancarie, finanziarie e strumentali controllate dalla capogruppo, come definite dall'articolo 59.
+c) le societa' bancarie e finanziarie controllate dalla capogruppo, come definite dall'articolo 59.
 
 c-bis) eventuali sottogruppi territoriali facenti capo a una banca costituita in forma di societa' per azioni sottoposta a direzione e coordinamento della capogruppo di cui alla lettera a) e composti dalle altre societa' di cui alle lettere b) e c).
 
-1-bis. Le banche di credito cooperativo aventi sede legale nelle province autonome di Trento e di Bolzano possono rispettivamente costituire autonomi gruppi bancari cooperativi composti solo da banche aventi sede e operanti esclusivamente nella medesima provincia autonoma e che comunque non abbiano piu' di due sportelli siti in province limitrofe, tra cui la corrispondente banca capogruppo, la quale adotta una delle forme di cui all'articolo 14, comma 1, lettera a); il requisito minimo di patrimonio netto e' stabilito dalla Banca d'Italia ai sensi del comma 7-bis.Le medesime banche hanno la facolta' di adottare, in alternativa alla costituzione del gruppo bancario cooperativo, sistemi di tutela istituzionale, in coerenza con quanto previsto dall'articolo 113, paragrafo 7, del regolamento (UE) n. 575/2013 del Parlamento europeo e del Consiglio, del 26 agosto 2013.
+1-bis. Le banche di credito cooperativo aventi sede legale nelle province autonome di Trento e di Bolzano possono rispettivamente costituire autonomi gruppi bancari cooperativi composti solo da banche aventi sede e operanti esclusivamente nella medesima provincia autonoma e che comunque non abbiano piu' di due sportelli siti in province limitrofe, tra cui la corrispondente banca capogruppo, la quale adotta una delle forme di cui all'articolo 14, comma 1, lettera a); il requisito minimo di patrimonio netto e' stabilito dalla Banca d'Italia ai sensi del comma 7-bis. Le medesime banche hanno la facolta' di adottare, in alternativa alla costituzione del gruppo bancario cooperativo, sistemi di tutela istituzionale, in coerenza con quanto previsto dall'articolo 113, paragrafo 7, del regolamento (UE) n. 575/2013 del Parlamento europeo e del Consiglio, del 26 agosto 2013.
 
 2. Lo statuto della capogruppo indica il numero massimo delle azioni con diritto di voto che possono essere detenute da ciascun socio, direttamente o indirettamente, ai sensi dell'articolo 22, comma 1.
 
