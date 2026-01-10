@@ -1,6 +1,6 @@
 ## Art. 128-duodecies. · Disposizioni procedurali
 
-1. Per il mancato pagamento dei contributi o altre somme dovute ai fini dell'iscrizione negli elenchi di cui agli articoli 128-quater, comma 2, e 128-sexies, comma 2, per l'inosservanza degli obblighi di aggiornamento professionale, la violazione di norme legislative o amministrative che regolano l'attivita' di agenzia in attivita' finanziaria o di mediazione creditizia, la mancata comunicazione o trasmissione di informazioni o documenti richiesti, l'Organismo applica nei confronti degli iscritti:
+1. Per l'inosservanza degli obblighi di aggiornamento professionale, la violazione di norme legislative o amministrative che regolano l'attivita' di agenzia in attivita' finanziaria o di mediazione creditizia, la mancata o tardiva comunicazione o trasmissione di informazioni o documenti richiesti ivi compreso l'elenco dei dipendenti e collaboratori di cui all'articolo 128-novies, comma 3, la mancata o tardiva vigilanza sui dipendenti e collaboratori di cui all'articolo 128-novies, comma 1, l'ostacolo alle attivita' ispettive o di controllo ovvero la mancata ottemperanza alle sanzioni irrogate ai sensi del presente comma, l'Organismo applica nei confronti degli iscritti:
 
 a) il richiamo scritto;
 
@@ -50,7 +50,7 @@ e) informare l'autorita' competente dello Stato membro di origine della violazio
 
 f) procedere ai sensi di quanto previsto dalla lettera e), quando un soggetto che opera in regime di libera prestazione dei servizi ha commesso una violazione delle disposizioni previste ai sensi del capo I-bis del titolo VI del presente testo unico e dell'articolo 13, comma 1-bis, lettera b), numero 1), del decreto legislativo 13 agosto 2010, n. 141.
 
-1-septies. Con decreto del Ministro dell'economia e delle finanze sono stabilite, sentita la Banca d'Italia, le forme e le modalita' con le quali l'Organismo esercita i poteri previsti dal comma 1-sexies
+1-septies. Con decreto del Ministro dell'economia e delle finanze sono stabilite, sentita la Banca d'Italia, le forme e le modalita' con le quali l'Organismo esercita i poteri previsti dal comma 1-sexies.
 
 2. COMMA ABROGATO DAL D.LGS. 13 AGOSTO 2010, N. 141, COME MODIFICATO DAL D.LGS. 19 SETTEMBRE 2012, N. 169.
 
@@ -62,10 +62,14 @@ b) inattivita' protrattasi per oltre un anno salvo comprovati motivi;
 
 c) cessazione dell'attivita'.
 
+c-bis) mancato pagamento del contributo di iscrizione entro il termine massimo, non superiore a quarantacinque giorni, comunicato dall'Organismo degli agenti e mediatori (OAM) per l'adempimento tardivo, nonche' delle altre somme dovute per l'iscrizione negli elenchi.
+
 3-bis. COMMA ABROGATO DAL D.L. 6 NOVEMBRE 2021, N. 152, CONVERTITO CON MODIFICAZIONI DALLA L. 29 DICEMBRE 2021, N. 233.
 
-4. L'agente in attivita' finanziaria e il mediatore creditizio cancellati ai sensi del comma 1 possono richiedere una nuova iscrizione purche' siano decorsi cinque anni dalla pubblicazione della cancellazione.
+4. I soggetti cancellati ai sensi del comma 1 possono richiedere una nuova iscrizione o esercitare attivita' di collaborazione, amministrazione, direzione, controllo oppure di dipendente o collaboratore ai sensi dell'articolo 128-novies, comma 2, presso persone giuridiche iscritte o che presentano domanda di iscrizione purche' siano decorsi cinque anni dalla pubblicazione della cancellazione.
 
-5. In caso di necessita' e urgenza, puo' essere disposta in via cautelare la sospensione dagli elenchi previsti dagli articoli 128-quater e 128-sexies per un periodo massimo di otto mesi, qualora sussistano precisi elementi che facciano presumere gravi violazioni di norme legislative o amministrative che regolano l'attivita' di agenzia in attivita' finanziaria o di mediazione creditizia.
+4-bis. Nel caso di persone giuridiche, la disposizione di cui al comma 4 si applica a coloro che svolgono attivita' di amministrazione, direzione e controllo, quando la cancellazione e' conseguenza della violazione di doveri propri o dell'organo di appartenenza.
 
-6. l'Organismo annota negli elenchi i provvedimenti adottati ai sensi del comma 1, lettere b) e c), e del comma 3.
+5. In caso di necessita' e urgenza, puo' essere disposta in via cautelare , nei confronti degli agenti in attivita' finanziaria e dei mediatori creditizi, la sospensione dagli elenchi previsti dagli articoli 128-quater e 128-sexies per un periodo massimo di otto mesi, qualora sussistano precisi elementi che facciano presumere gravi violazioni di norme legislative o amministrative che regolano l'attivita' di agenzia in attivita' finanziaria o di mediazione creditizia.
+
+6. L'Organismo annota negli elenchi i provvedimenti adottati ai sensi del comma 1, lettere a-bis), b) e c), e del comma 3 e pubblica gli stessi nel proprio bollettino elettronico in seguito al decorso dei termini di impugnazione previsti dalla legge.

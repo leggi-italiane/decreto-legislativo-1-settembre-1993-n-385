@@ -1,4 +1,4 @@
-## Art. 120-undecies. · (Verifica del merito creditizio).
+## Art. 120-undecies. · (Verifica del merito creditizio)
 
 1. Prima della conclusione del contratto di credito, il finanziatore svolge una valutazione approfondita del merito creditizio del consumatore, tenendo conto dei fattori pertinenti per verificare le prospettive di adempimento da parte del consumatore degli obblighi stabiliti dal contratto di credito. La valutazione del merito creditizio e' effettuata sulla base delle informazioni sulla situazione economica e finanziaria del consumatore necessarie, sufficienti e proporzionate e opportunamente verificate.
 
@@ -8,11 +8,11 @@
 
 4. Prima di procedere a un aumento significativo dell'importo totale del credito dopo la conclusione del contratto di credito, il finanziatore svolge una nuova valutazione del merito creditizio del consumatore sulla base di informazioni aggiornate, a meno che il credito supplementare fosse previsto e incluso nella valutazione del merito creditizio originaria.
 
-5. Quando la domanda di credito e' respinta, il finanziatore informa il consumatore senza indugio del rifiuto e, se del caso, del fatto che la decisione e' basata sul trattamento automatico di dati.
+5. Quando la domanda di credito e' respinta, il finanziatore informa il consumatore senza indugio del rifiuto ....
 
 6. Il presente articolo non pregiudica l'applicazione del decreto legislativo 30 giugno 2003, n. 196.
 
-7. Si applica quanto stabilito ai sensi dell'articolo 125.
+7. COMMA ABROGATO DAL D.LGS. 31 DICEMBRE 2025, N. 212.
 
 8. I finanziatori elaborano e documentano la propria politica di offerta di contratti di credito, che include l'elencazione dei tipi di diritti e beni su cui puo' vertere l'ipoteca.
 
