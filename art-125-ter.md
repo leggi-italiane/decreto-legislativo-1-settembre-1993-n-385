@@ -1,8 +1,10 @@
 ## Art. 125-ter. · Recesso del consumatore
 
-1. Il consumatore puo' recedere dal contratto di credito entro quattordici giorni; il termine decorre dalla conclusione del contratto o, se successivo, dal momento in cui il consumatore riceve tutte le condizioni e le informazioni previste ai sensi dell'articolo 125-bis, comma 1. PERIODO SOPPRESSO DAL D.LGS. 31 DICEMBRE 2025, N. 212.
+1. Il consumatore puo' recedere dal contratto di credito entro quattordici giorni; il termine decorre dalla conclusione del contratto o, se successivo, dal momento in cui il consumatore riceve tutte le condizioni e le informazioni previste ai sensi dell'articolo 125-bis, comma 1. PERIODO SOPPRESSO DAL D.LGS. 31 DICEMBRE 2025, N.
 
-1-bis. Qualora il consumatore non abbia ricevuto le condizioni contrattuali e le informazioni di cui all'articolo 125-bis, comma 1, il periodo di recesso scade in ogni caso dodici mesi e quattordici giorni dopo la conclusione del contratto di credito.
+212. 1-bis.
+
+Qualora il consumatore non abbia ricevuto le condizioni contrattuali e le informazioni di cui all'articolo 125-bis, comma 1, il periodo di recesso scade in ogni caso dodici mesi e quattordici giorni dopo la conclusione del contratto di credito.
 
 1-ter. Il comma 1-bis non si applica se il consumatore non e' stato informato dell'esistenza del diritto di recesso e dei termini e delle condizioni per esercitarlo in conformita' a quanto previsto ai sensi dell'articolo 125-bis, comma 1.
 
@@ -10,7 +12,7 @@
 
 2. Il consumatore che recede:
 
-a) ne da' comunicazione al finanziatore inviandogli, prima della scadenza del termine previsto dal comma 1, una comunicazione su supporto cartaceo o altro supporto durevole, scelto dal consumatore e specificato nel contratto di credito, conformemente a quanto indicato nel contratto ai sensi dell'articolo 125-bis, comma 1. In caso di contratti a distanza conclusi mediante un'interfaccia online, si applica l'articolo 54-bis del decreto legislativo 6 settembre 2005, n. 206;;
+a) ne da' comunicazione al finanziatore inviandogli, prima della scadenza del termine previsto dal comma 1, una comunicazione su supporto cartaceo o altro supporto durevole, scelto dal consumatore e specificato nel contratto di credito, conformemente a quanto indicato nel contratto ai sensi dell'articolo 125-bis, comma 1. In caso di contratti a distanza conclusi mediante un'interfaccia online, si applica l'articolo 54-bis del decreto legislativo 6 settembre 2005, n. 206;
 
 b) se il contratto ha avuto esecuzione in tutto o in parte, entro trenta giorni dall'invio della comunicazione prevista dalla lettera a), restituisce il capitale e paga gli interessi maturati fino al momento della restituzione, calcolati secondo quanto stabilito dal contratto. Inoltre, rimborsa al finanziatore le somme non ripetibili da questo corrisposte alla pubblica amministrazione.
 

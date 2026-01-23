@@ -285,7 +285,7 @@
 - [Art. 120-sexies. · (Ambito di applicazione).](art-120-sexies.md)
 - [Art. 120-septies. · (Principi generali).](art-120-septies.md)
 - [Art. 120-octies. · (Pubblicita').](art-120-octies.md)
-- [Art. 120-novies. · (Obblighi precontrattuali).](art-120-novies.md)
+- [Art. 120-novies. · (Obblighi precontrattuali)](art-120-novies.md)
 - [Art. 120-decies. · (Obblighi di informazione relativi agli intermediari del credito).](art-120-decies.md)
 - [Art. 120-undecies. · (Verifica del merito creditizio)](art-120-undecies.md)
 - [Art. 120-undecies.1. · (Banche dati).](art-120-undecies.1.md)

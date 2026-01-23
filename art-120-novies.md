@@ -1,4 +1,4 @@
-## Art. 120-novies. · (Obblighi precontrattuali).
+## Art. 120-novies. · (Obblighi precontrattuali)
 
 1. Il finanziatore o l'intermediario del credito mette a disposizione del consumatore, in qualsiasi momento, un documento contenente informazioni generali chiare e comprensibili sui contratti di credito offerti, su supporto cartaceo o altro supporto durevole.
 
@@ -8,7 +8,7 @@ a) le informazioni e le evidenze documentali che il consumatore deve fornire ai 
 
 b) l'avvertimento che il credito non puo' essere accordato se la valutazione del merito creditizio non puo' essere effettuata a causa della scelta del consumatore di non fornire le informazioni o gli elementi di verifica necessari alla valutazione;
 
-c) se verra' consultata una banca dati, in conformita' dell'articolo 13 del decreto legislativo 30 giugno 2003, n. 196;
+c) se verra' consultata una banca dati, in conformita' degli articoli 13 e 14 del regolamento (UE) 2016/679 del Parlamento europeo e del Consiglio, del 27 aprile 2016;
 
 d) se del caso, la possibilita' di ricevere servizi di consulenza.
 
@@ -30,6 +30,6 @@ a) il contenuto, i criteri di redazione, le modalita' di messa a disposizione de
 
 b) le modalita' e la portata dei chiarimenti da fornire al consumatore ai sensi del comma 5;
 
-c) gli obblighi specifici da osservare nei casi di comunicazioni mediante telefonia vocale, anche prevedendo informazioni aggiuntive rispetto a quanto previsto dall'articolo 67-novies del Codice del consumo;
+c) gli obblighi specifici da osservare nei casi di comunicazioni mediante telefonia vocale, anche prevedendo informazioni aggiuntive rispetto a quanto previsto dall'articolo 59-quinquies, comma 2, del Codice del consumo;
 
 d) l'informazione da rendere al consumatore sul contenuto e sui possibili effetti dell'accordo previsto dall'articolo 120-quinquiesdecies, comma 3.
