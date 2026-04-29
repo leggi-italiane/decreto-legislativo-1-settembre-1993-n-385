@@ -225,7 +225,7 @@
 - [Art. 112. · Altri soggetti operanti nell'attivita' di concessione di finanziamenti](art-112.md)
 - [Art. 112-bis. · Organismo per la tenuta dell'elenco dei confidi](art-112-bis.md)
 - [Art. 113. · (Controlli sull'elenco previsto dall'articolo 111).](art-113.md)
-- [Art. 113-bis. · Sospensione degli organi di amministrazione e controllo](art-113-bis.md)
+- [Art. 113-bis. · Sospensione degli organi](art-113-bis.md)
 - [Art. 113-ter. · Revoca dell'autorizzazione e liquidazione](art-113-ter.md)
 - [Art. 114. · Norme finali](art-114.md)
 - [Capo II · ACQUISTO E GESTIONE DI CREDITI IN SOFFERENZA E GESTORI DI CREDITI IN SOFFERENZA](altro/chp_XXXVI.md)

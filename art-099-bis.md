@@ -10,6 +10,8 @@ La Banca d'Italia accerta la sussistenza dei presupposti per un regolare svolgim
 
 4. Nei confronti della societa' in liquidazione restano fermi i poteri delle autorita' creditizie previsti nel presente decreto.
 
+4-bis. La Banca d'Italia puo' emanare disposizioni attuative del presente articolo.
+
 5. Alla procedura di liquidazione disciplinata dal presente articolo si applica l'articolo 97.
 
 6. Il presente articolo si applica anche alle societa' italiane indicate agli articoli 69.1 e 69.2.
