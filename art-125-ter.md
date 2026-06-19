@@ -1,10 +1,8 @@
 ## Art. 125-ter. · Recesso del consumatore
 
-1. Il consumatore puo' recedere dal contratto di credito entro quattordici giorni; il termine decorre dalla conclusione del contratto o, se successivo, dal momento in cui il consumatore riceve tutte le condizioni e le informazioni previste ai sensi dell'articolo 125-bis, comma 1. PERIODO SOPPRESSO DAL D.LGS. 31 DICEMBRE 2025, N.
+1. Il consumatore puo' recedere dal contratto di credito entro quattordici giorni; il termine decorre dalla conclusione del contratto o, se successivo, dal momento in cui il consumatore riceve tutte le condizioni e le informazioni previste ai sensi dell'articolo 125-bis, comma 1. IL D.LGS. 31 DICEMBRE 2025, N. 209, HA CONFERMATO L'ABROGAZIONE DEL PRESENTE PERIODO.
 
-212. 1-bis.
-
-Qualora il consumatore non abbia ricevuto le condizioni contrattuali e le informazioni di cui all'articolo 125-bis, comma 1, il periodo di recesso scade in ogni caso dodici mesi e quattordici giorni dopo la conclusione del contratto di credito.
+1-bis. Qualora il consumatore non abbia ricevuto le condizioni contrattuali e le informazioni di cui all'articolo 125-bis, comma 1, il periodo di recesso scade in ogni caso dodici mesi e quattordici giorni dopo la conclusione del contratto di credito.
 
 1-ter. Il comma 1-bis non si applica se il consumatore non e' stato informato dell'esistenza del diritto di recesso e dei termini e delle condizioni per esercitarlo in conformita' a quanto previsto ai sensi dell'articolo 125-bis, comma 1.
 
@@ -20,4 +18,4 @@ b) se il contratto ha avuto esecuzione in tutto o in parte, entro trenta giorni 
 
 4. Il recesso disciplinato dal presente articolo si estende automaticamente, anche in deroga alle condizioni e ai termini eventualmente previsti dalla normativa di settore, ai contratti aventi a oggetto servizi accessori connessi col contratto di credito, se tali servizi sono resi dal finanziatore ovvero da un terzo sulla base di un accordo col finanziatore. L'esistenza dell'accordo e' presunta. E' ammessa, da parte del terzo, la prova contraria.
 
-5. COMMA ABROGATO DAL D.LGS. 31 DICEMBRE 2025, N. 212.
+5. IL D.LGS. 31 DICEMBRE 2025, N. 209, HA CONFERMATO L'ABROGAZIONE DEL PRESENTE COMMA.
