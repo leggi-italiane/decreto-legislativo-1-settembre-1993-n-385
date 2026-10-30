@@ -410,7 +410,7 @@
 - [Art. 145.2. · (Collaborazione tra Autorita').](art-145.2.md)
 - [Art. 145.3. · (Cumulo di procedimenti amministrativi e penali).](art-145.3.md)
 - [Art. 145-bis. · Procedure contenziose](art-145-bis.md)
-- [Art. 145-ter. · (Comunicazione all'ABE sulle sanzioni applicate).](art-145-ter.md)
+- [Art. 145-ter. · Comunicazione all'ABE e all'ESAP sulle sanzioni applicate](art-145-ter.md)
 - [Art. 145-quater. · (Disposizioni di attuazione).](art-145-quater.md)
 - [TITOLO IX · DISPOSIZIONI TRANSITORIE E FINALI](altro/chp_LVII.md)
 - [Articolo 146 · (Sorveglianza sul sistema dei pagamenti)](art-146.md)

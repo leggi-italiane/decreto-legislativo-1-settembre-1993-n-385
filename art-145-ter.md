@@ -1,3 +1,3 @@
-## Art. 145-ter. · (Comunicazione all'ABE sulle sanzioni applicate).
+## Art. 145-ter. · Comunicazione all'ABE e all'ESAP sulle sanzioni applicate
 
-1. La Banca d'Italia comunica all'ABE le sanzioni amministrative applicate ai sensi del presente titolo, ivi comprese quelle pubblicate in forma anonima, nonche' le informazioni ricevute dai soggetti interessati sulle azioni da essi avviate avverso i provvedimenti sanzionatori e sull'esito delle stesse.
+1. La Banca d'Italia comunica all'ABE le sanzioni amministrative applicate ai sensi del presente titolo, ivi comprese quelle pubblicate in forma anonima, nonche' le informazioni ricevute dai soggetti interessati sulle azioni da essi avviate avverso i provvedimenti sanzionatori e sull'esito delle stesse. La Banca d'Italia comunica all'ESAP le informazioni relative alle sanzioni amministrative applicate per le quali e' organismo di raccolta ai sensi degli articoli 4 e 5 del decreto legislativo adottato in attuazione dell'articolo 22 della legge 13 giugno 2025, n. 91.
